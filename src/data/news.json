@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20259323",
+    "sourceUrl": "https://yle.fi/a/74-20259323?origin=rss",
+    "title": "Janne Antikainen is Kotka's new mayor",
+    "originalSummary": "Kotkan kaupunginjohtajahaun loppusuoralle etenivät Janne Antikainen ja Marko Karvinen.",
+    "analysis": "The Kotka city council elected Janne Antikainen as the municipality's new mayor with a vote of 36 to 15, succeeding Esa Sirviö. Antikainen brings a background as a development director at consulting firm MDI and holds a longstanding personal and academic connection to the region. Strong municipal leadership is essential for steering local economic development and administrative efficiency, especially in growing industrial towns facing structural transitions. Antikainen's appointment should be supported, as his combination of private sector consulting experience and academic familiarity with the region's networks provides a solid foundation for pragmatic local governance.",
+    "publishedAt": "Mon, 30 Nov 2026 18:26:10 +0200",
+    "category": "Local Government",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20257066",
     "sourceUrl": "https://yle.fi/a/74-20257066?origin=rss",
     "title": "Incident in Dormitory Thwarted a Youth's Independence – Case Reflects Situation in Vocational Special Education Institutions",
@@ -535,17 +546,6 @@
     "analysis": "Minister of Education Anders Adlercreutz proposes introducing clear, quantitative targets into the school curriculum, such as reading a book every month, to improve students' focus and foundational skills amidst declining PISA results, while rejecting nationwide standardized tests due to concerns over increased stress and narrowed teaching. Quantitative benchmarks in foundational education effectively establish minimum competencies and combat falling literacy rates by removing ambiguity from learning outcomes. This specific proposal should be supported as a practical, low-barrier tool to enhance core academic skills, though policymakers must ensure these metrics remain qualitative enough to avoid bureaucratic rigidity.",
     "publishedAt": "Sat, 14 Nov 2026 12:43:57 +0200",
     "category": "Education Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20256959",
-    "sourceUrl": "https://yle.fi/a/74-20256959?origin=rss",
-    "title": "Law Ensuring Electricity Sufficiency is Delayed from Schedule",
-    "originalSummary": "",
-    "analysis": "The Finnish government's proposed legislation aimed at securing electricity grid capacity and guaranteeing connection rights for households is facing delays after missing its initial parliamentary deadline, though authorities still aim to pass it during the current electoral term. While regulatory delays create short-term uncertainty for grid planning, the underlying policy is essential for managing capacity constraints during the ongoing energy transition. The legislative proposal should be supported and expedited through parliament, as clear regulatory frameworks are vital for efficient grid utilization and protecting consumer access.",
-    "publishedAt": "Sat, 14 Nov 2026 08:06:11 +0200",
-    "category": "Energy Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
