@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20259882",
+    "sourceUrl": "https://yle.fi/a/74-20259882?origin=rss",
+    "title": "Green Party and Left Alliance Submit Interpellation on Government Nature Policy",
+    "originalSummary": "",
+    "analysis": "The Green Party and the Left Alliance have submitted a parliamentary interpellation challenging the government's current nature and environmental policies. Such parliamentary measures are a core mechanism for holding the executive accountable on legislative and regulatory commitments, particularly regarding conservation targets and ecological sustainability. While interpellations often serve as political signaling from the opposition, substantive debates on nature policy are essential for balancing economic development with long-term ecological preservation. This specific policy challenge should be used constructively to press the government for transparent impact assessments on biodiversity, ensuring that environmental commitments are met efficiently without imposing disproportionate economic burdens.",
+    "publishedAt": "Tue, 01 Dec 2026 09:40:51 +0200",
+    "category": "Environment",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20259323",
     "sourceUrl": "https://yle.fi/a/74-20259323?origin=rss",
     "title": "Janne Antikainen is Kotka's new mayor",
@@ -535,17 +546,6 @@
     "analysis": "National Coalition Party vice chair and Defense Minister Antti Häkkänen defends his party's rightward shift, emphasizing stricter immigration controls, tougher stances on social security misuse, and increased defense spending amid growing regional threats. Sustaining robust defense capabilities and enforcing stricter integration criteria are logical responses to deteriorating security environments and fiscal constraints. This firm stance on national security and managed immigration should be supported to ensure long-term stability and social cohesion, provided enforcement remains proportionate and fair.",
     "publishedAt": "Sun, 15 Nov 2026 05:30:36 +0200",
     "category": "Defense and Immigration Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20256973",
-    "sourceUrl": "https://yle.fi/a/74-20256973?origin=rss",
-    "title": "”For example, a book every month” – Minister of Education Adlercreutz wants clear, quantitative targets for schools",
-    "originalSummary": "Ylen Ykkösaamussa vieraillut Anders Adlercreutz (r.) torjuu uuden ehdotuksen oppimistulosten parantamiseksi.",
-    "analysis": "Minister of Education Anders Adlercreutz proposes introducing clear, quantitative targets into the school curriculum, such as reading a book every month, to improve students' focus and foundational skills amidst declining PISA results, while rejecting nationwide standardized tests due to concerns over increased stress and narrowed teaching. Quantitative benchmarks in foundational education effectively establish minimum competencies and combat falling literacy rates by removing ambiguity from learning outcomes. This specific proposal should be supported as a practical, low-barrier tool to enhance core academic skills, though policymakers must ensure these metrics remain qualitative enough to avoid bureaucratic rigidity.",
-    "publishedAt": "Sat, 14 Nov 2026 12:43:57 +0200",
-    "category": "Education Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
