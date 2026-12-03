@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://yle.fi/a/74-20260313",
+    "sourceUrl": "https://yle.fi/a/74-20260313?origin=rss",
+    "title": "Timo Vornanen Heard by the Constitutional Law Committee: \"I aim to ensure the committee receives the most comprehensive information possible\"",
+    "originalSummary": "Perustuslakivaliokunnan puheenjohtajan Heikki Vestmanin (kok.) mukaan on mahdollista, että asia tulee täysistunnon käsiteltäväksi jo ennen joulua.",
+    "analysis": "The Finnish Parliament's Constitutional Law Committee is reviewing the potential removal of MP Timo Vornanen from office following his final, eight-month conditional prison sentence for offenses including firearm discharge. Vornanen delivered an 81-page statement to the committee, which must now evaluate whether his actions demonstrate a severe breach of the trust and respect required for a parliamentary mandate under the Finnish Constitution. The constitutional mechanism for removing an MP convicted of a deliberate crime safeguards the integrity and democratic legitimacy of the legislature. Allowing convicted individuals to retain parliamentary seats undermines public trust in state institutions and legislative accountability. Therefore, when a representative's criminal actions thoroughly forfeit public trust, the Constitutional Law Committee should proceed with recommending the termination of the mandate to uphold institutional standards.",
+    "publishedAt": "Thu, 03 Dec 2026 09:47:45 +0200",
+    "category": "Constitutional Law",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260334",
+    "sourceUrl": "https://yle.fi/a/74-20260334?origin=rss",
+    "title": "Non-Discrimination Ombudsman: Sinimusta Liike should be removed from the party register",
+    "originalSummary": "Suomi loukkaa kansanvälisiä velvoitteitaan, jos puolueen sallitaan osallistua eduskuntavaaleihin, yhdenvertaisuusvaltuutettu sanoo.",
+    "analysis": "Non-Discrimination Ombudsman Rainer Hiltunen has called on the Ministry of Justice, Prosecutor General, and Police Board to remove the ethno-nationalist Sinimusta Liike from the party register and dissolve it before the parliamentary elections, citing its openly racist and discriminatory platform. Allowing organizations that fundamentally reject constitutional equality and international human rights obligations to participate in democratic elections undermines the rule of law and international commitments. Therefore, enforcing legal mechanisms to disqualify such entities is a necessary and proportionate measure to protect public order and democratic integrity.",
+    "publishedAt": "Thu, 03 Dec 2026 09:42:41 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20258946",
+    "sourceUrl": "https://yle.fi/a/74-20258946?origin=rss",
+    "title": "Former NATO General's Biggest Security Concern Surprises: \"I Always Said We Use Too Much\"",
+    "originalSummary": "Puolan puolustusbudjetista aikanaan vastannut entinen Nato-kenraali kertoo Ylelle, miten liika varustautuminen voi heikentää yhteiskuntaa ja lopulta myös puolustusta.",
+    "analysis": "Former Polish general Andrzej Fałkowski warns that Europe's heavy military spending risks draining resources from essential public sectors like healthcare, education, and technology. While defense is necessary, efficiency and strategic allocation matter more than rigid GDP spending percentages. Focusing solely on military volume threatens long-term economic stability and public support.\n\nFrom a policy perspective, military readiness must be balanced with foundational economic strength to ensure sustainable security. Blindly escalating defense budgets without optimizing resource allocation risks creating hollow deterrence while undermining the societal foundations it aims to protect.",
+    "publishedAt": "Thu, 03 Dec 2026 09:40:24 +0200",
+    "category": "Defense and Security",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260035",
+    "sourceUrl": "https://yle.fi/a/74-20260035?origin=rss",
+    "title": "MTS Survey: Increasing number of Finns assess the military situation in Finland's neighboring areas as more threatening",
+    "originalSummary": "Tuki Suomen Nato-jäsenyydelle ja maanpuolustukselle on pysynyt vahvana, kertoo Maanpuolustustiedotuksen mielipidetutkimus.",
+    "analysis": "A recent MTS survey reveals that an increasing majority of Finns view their security environment as more threatening, driven by concerns over Russia and the reliability of U.S. defense commitments, while strong support for NATO membership and national defense remains intact. This shift underscores a pragmatic public realization that European nations must shoulder greater collective defense responsibilities in an increasingly unstable geopolitical landscape. Policymakers should respond to these legitimate threat perceptions by steadily sustaining defense investments and modernizing capabilities, as robust deterrence is essential to safeguard national sovereignty and maintain public confidence in long-term security.",
+    "publishedAt": "Thu, 03 Dec 2026 09:00:35 +0200",
+    "category": "Defense and Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20259704",
+    "sourceUrl": "https://yle.fi/a/74-20259704?origin=rss",
+    "title": "An 800,000-Euro Error in Tax Data Forces Äänekoski to Revise Its Budget",
+    "originalSummary": "Äänekosken kaupunki muutti jo hyväksyttyä talousarvioesitystä, koska kiinteistöverojen tuotto oli arvioitu liian suureksi. Syynä oli virhe verottajan tiedoissa.",
+    "analysis": "An erroneous property tax calculation by the Tax Administration created an 800,000-euro shortfall in Äänekoski's projected revenues, forcing the city council to reopen its budget and plan for future spending cuts and potential tax hikes. While relying on preliminary state tax forecasts is standard municipal practice, unexpected data discrepancies of this magnitude undermine fiscal planning and expose local governments to severe budgetary instability. To mitigate these risks, the state must improve the accuracy and timeliness of its property tax data systems, ensuring municipalities can rely on stable revenue estimates without resorting to reactive tax increases.",
+    "publishedAt": "Thu, 03 Dec 2026 08:40:16 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20260000",
     "sourceUrl": "https://yle.fi/a/74-20260000?origin=rss",
     "title": "This is how welfare areas justify why they do not grant services to people with disabilities: \"We comply with the law\"",
@@ -493,60 +548,5 @@
     "category": "Regional Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257274",
-    "sourceUrl": "https://yle.fi/a/74-20257274?origin=rss",
-    "title": "A Tax Mistake of Nearly 270,000 Euros, Dual Roles, and an 11-Million-Euro Plot: Vaasa Investigates Responsibilities for the Mega-Project Mess",
-    "originalSummary": "Tarkastuslautakunta tutkii useita epäselvyyksiä Vaasan ja YIT:n suurhankkeessa. Lautakunta kuulee kaupungin johtavia viranhaltijoita tiistaina.",
-    "analysis": "The Vaasa audit committee is investigating potential financial engineering in the 2019 municipal accounts, where a city-owned plot was transferred to a subsidiary at an inflated book value of 11.2 million euros to artificially generate a surplus and bypass severe deficit rules. Additionally, the project suffered from severe administrative failures, including a missed transfer tax deadline leading to a heavy penalty interest. Such accounting maneuvers undermine fiscal transparency and prudent municipal governance, prioritizing optics over genuine economic health. This practice of using paper-gain intra-group transfers to mask structural deficits should be firmly rejected to ensure strict fiscal accountability in public administration.",
-    "publishedAt": "Tue, 17 Nov 2026 13:33:58 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257160",
-    "sourceUrl": "https://yle.fi/a/74-20257160?origin=rss",
-    "title": "New Proposal: Education Should Be Paid For If Incomes Exceed a Certain Limit",
-    "originalSummary": "Elinkeinoelämän valtuuskunnan mallissa ihminen maksaisi koulutuksensa kuluja takaisin yhteiskunnalle, jos hän tienaisi valmistumisen jälkeen riittävästi rahaa.",
-    "analysis": "The Confederation of Finnish Industries (Eva) proposes an educational account model where students would pay income-contingent fees for higher education based on field-specific earnings and employment prospects, while serial students and those whose additional degrees yield mostly private rather than public benefits would bear higher costs. This policy targets inefficiencies in public funding by aligning student contributions with post-graduation earning potential, thereby improving fiscal transparency and resource allocation in the higher education system. The proposal should be supported because introducing income-contingent repayments for higher-cost or secondary degrees ensures a fairer burden-sharing between the individual and society, protecting public funds while maintaining access through risk-free, earnings-linked terms.",
-    "publishedAt": "Tue, 17 Nov 2026 06:00:35 +0200",
-    "category": "Education Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257239",
-    "sourceUrl": "https://yle.fi/a/74-20257239?origin=rss",
-    "title": "Property Acquired Through Crime Can Soon Be Confiscated by the State",
-    "originalSummary": "Lakimuutos tulee voimaan lähiviikkoina. Se koskee myös kryptovaluuttaa.",
-    "analysis": "Finland is introducing a new law allowing the state to permanently confiscate high-value assets, including cryptocurrencies, identified during criminal investigations without waiting for a final conviction. Aimed primarily at curbing youth and gang crime as well as tax evasion, this policy increases the financial friction of illicit activities by ensuring criminals cannot easily enjoy their proceeds. Such non-conviction-based asset forfeiture is a necessary and efficient tool in modern law enforcement, particularly given the anonymity and mobility of digital assets. This legislative proposal should be supported as it strengthens the rule of law and directly targets the economic incentives driving organized crime.",
-    "publishedAt": "Mon, 16 Nov 2026 19:15:54 +0200",
-    "category": "Law and Order",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20253556",
-    "sourceUrl": "https://yle.fi/a/74-20253556?origin=rss",
-    "title": "Ramona Nurminen Has Worked at a Library for 1.5 Years Without Pay: 'I Am Being Exploited'",
-    "originalSummary": "Ministeriö pitää 1,5 vuoden palkatonta työssäoppimista pitkänä. Ammatillisen oppilaitoksen ja Vantaan kirjaston mukaan opiskelija ei korvaa työvoimaa.",
-    "analysis": "Finland's vocational education framework permits extended unpaid training contracts without statutory time limits or clear mandates to transition into paid apprenticeships, leading to cases where students perform regular public-sector labor without wages while relying on basic social security. While hands-on workplace learning is vital for skill acquisition, leaving the system unregulated creates perverse incentives for employers to replace permanent staff with unpaid trainees, distorting municipal labor markets and imposing severe economic hardship on career changers. The legislation should be amended to establish strict statutory caps on the duration of unpaid training and enforce mandatory transitions to paid apprenticeships once trainees perform core operational duties independently.",
-    "publishedAt": "Mon, 16 Nov 2026 05:35:35 +0200",
-    "category": "Education Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257090",
-    "sourceUrl": "https://yle.fi/a/74-20257090?origin=rss",
-    "title": "Defense Minister Häkkänen on Estonia's Arson Attempt: Russia Is Desperate",
-    "originalSummary": "Puolustusministeri Antti Häkkänen muistuttaa, että Suomi on jo nostanut valmiutta ja kriittisten kohteiden suojelutasoa.",
-    "analysis": "Finnish Defense Minister Antti Häkkänen confirmed that Finland has elevated its readiness to protect critical infrastructure following increased Russian sabotage threats across Europe, including an arson attempt against a drone company in Estonia. Proactively tightening physical and cyber protection around strategic assets is both necessary and efficient, as it deters covert hybrid attacks designed to erode Western resolve beneath the threshold of open military conflict. This elevated defense posture should be firmly supported and institutionalized into permanent public-private security protocols, ensuring critical networks remain resilient against ongoing asymmetric threats.",
-    "publishedAt": "Sun, 15 Nov 2026 18:21:38 +0200",
-    "category": "Defense Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
   }
 ]
