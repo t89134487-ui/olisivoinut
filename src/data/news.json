@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://yle.fi/a/74-20260194",
+    "sourceUrl": "https://yle.fi/a/74-20260194?origin=rss",
+    "title": "Housing Construction Collapses to Depression-Era Levels, with No Turnaround in Sight",
+    "originalSummary": "Valtiontuki on pönkittänyt asuntorakentamista. Nyt sitäkin leikataan rajusti.",
+    "analysis": "Finnish housing construction has plunged to historic lows, comparable to the late 1940s, exacerbated by sharp cuts in state housing subsidies and lacking private demand. While state support has heavily sustained the market in recent years, the government's aggressive reduction of interest-subsidized loans threatens to shrink completions further. Rapidly withdrawing state support amidst a severe private sector slump risks crippling the construction industry permanently and worsening long-term housing scarcity. The government should temporarily maintain targeted construction subsidies to stabilize the sector until private demand recovers, rather than compounding the downturn through premature fiscal tightening.",
+    "publishedAt": "Fri, 04 Dec 2026 08:29:20 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260422",
+    "sourceUrl": "https://yle.fi/a/74-20260422?origin=rss",
+    "title": "Swedish Professors Suggest Wage Reductions as a Solution to Finland's Debt Spiral",
+    "originalSummary": "Suomen ja Ruotsin velkakäyrät sojottavat täysin eri suuntiin. Tutkijan mukaan Suomessa on liikaa automaattisesti kasvavia julkisia menoja Ruotsiin verrattuna.",
+    "analysis": "Swedish economic experts suggest that Finland should lower public spending by dismantling index-linked welfare entitlements and implement internal devaluation through wage moderation to tackle its rising debt-to-GDP ratio. While reducing automatic spending and enhancing budget discipline are necessary fiscal reforms to restore long-term macroeconomic stability, forced wage suppression risks dampening domestic consumption and harming growth. Finland should prioritize structural spending reforms and productivity-enhancing investments over blunt wage cuts to achieve sustainable fiscal balance.",
+    "publishedAt": "Fri, 04 Dec 2026 08:00:38 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260140",
+    "sourceUrl": "https://yle.fi/a/74-20260140?origin=rss",
+    "title": "From Which Organizations Are Grants Going to Be Cut the Most – Several Facing Loss of Over One Million Euros in Support",
+    "originalSummary": "Kävimme läpi sosiaali- ja terveysjärjestöille ehdotettujen STEA-avustusten leikkaukset.",
+    "analysis": "The Finnish government is proposing significant cuts of roughly 84 million euros to social and health organizations' STEA grants as part of broader state budget austerity measures, leaving several major NGOs facing severe funding reductions or total elimination of support. While fiscal consolidation is necessary to stabilize public finances, indiscriminate cuts to frontline welfare and support services risk shifting a heavier, more costly burden onto municipalities and the statutory healthcare system. Targeted adjustments focusing strictly on administrative overhead rather than direct client-facing and supportive services would achieve necessary savings while preserving vital societal safety nets.",
+    "publishedAt": "Fri, 04 Dec 2026 07:36:54 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20260313",
     "sourceUrl": "https://yle.fi/a/74-20260313?origin=rss",
     "title": "Timo Vornanen Heard by the Constitutional Law Committee: \"I aim to ensure the committee receives the most comprehensive information possible\"",
@@ -513,39 +546,6 @@
     "analysis": "Democrat Mary Peltola has won the Senate seat in Alaska, defeating Republican incumbent Dan Sullivan and shifting the projected Senate balance to 56 seats for the Democrats. This electoral outcome highlights the shifting political dynamics in traditionally conservative states and strengthens the legislative majority for the Democratic agenda. Such results underscore the increasing importance of localized candidate appeal over rigid partisan alignments in rural and indigenous-heavy constituencies.",
     "publishedAt": "Wed, 18 Nov 2026 05:41:33 +0200",
     "category": "International Politics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257572",
-    "sourceUrl": "https://yle.fi/a/74-20257572?origin=rss",
-    "title": "HS Poll: National Coalition Party Support at Historic Low",
-    "originalSummary": "Perussuomalaiset on kirinyt aivan kokoomuksen kannoille.",
-    "analysis": "The latest Helsingin Sanomat poll shows the National Coalition Party's support dropping to a historic low of 15.6 percent, placing it in a tight race with the Finns Party at 15.4 percent, while the SDP remains the most popular party at 23.0 percent. Such dramatic shifts in voter intentions reflect growing public discontent with current economic tightening and austerity measures implemented by the government. Addressing these plunging approval numbers requires a careful reassessment of communication and fiscal prioritization to rebuild public trust in the government's reform agenda.",
-    "publishedAt": "Wed, 18 Nov 2026 02:37:40 +0200",
-    "category": "Politics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257544",
-    "sourceUrl": "https://yle.fi/a/74-20257544?origin=rss",
-    "title": "Finnish authorities warned defense companies before attack on Estonian drone firm, says executive",
-    "originalSummary": "Suomalaisyrittäjien mukaan Euroopan pitää viimeistään nyt herätä ymmärtämään Venäjän uhka.",
-    "analysis": "Following Russian-backed sabotage operations against defense firms in Estonia, Finnish authorities proactively warned domestic defense companies, prompting them to heighten security measures. This intelligence-led early warning approach demonstrates high efficiency in mitigating hybrid threats and protecting critical defense infrastructure in the Nordic-Baltic region. Authorities must continue strengthening public-private intelligence sharing and cybersecurity standards, as the integration of defense manufacturing tied to Ukraine makes European defense supply chains prime targets for asymmetric warfare.",
-    "publishedAt": "Tue, 17 Nov 2026 19:33:04 +0200",
-    "category": "National Security",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257166",
-    "sourceUrl": "https://yle.fi/a/74-20257166?origin=rss",
-    "title": "Sulkava and Hailuoto facing an unpleasant surprise: funding to be cut if no longer considered full archipelago municipalities",
-    "originalSummary": "Maa- ja metsätalousministeriö valmistelee Sulkavan ja Hailuodon saaristostatuksen muuttamista saaristo-osakunniksi.",
-    "analysis": "The Ministry of Agriculture and Forestry is preparing a regulatory change to reclassify Sulkava and Hailuoto from archipelago municipalities to sub-archipelago municipalities due to newly built bridges, resulting in significant state subsidy cuts from 2028. While updating funding criteria to reflect improved accessibility through fixed infrastructure promotes fiscal efficiency and resource allocation, penalizing municipalities with rigid cuts risks undermining their local vitality and ongoing investments. Linking status changes strictly to bridge completion overlooks lingering permanent cost disadvantages caused by surrounding waterways, suggesting that the reform should be paused until a broader, more holistic evaluation of the archipelago law and regional realities is completed.",
-    "publishedAt": "Tue, 17 Nov 2026 14:51:18 +0200",
-    "category": "Regional Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
