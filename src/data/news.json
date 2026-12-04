@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20260707",
+    "sourceUrl": "https://yle.fi/a/74-20260707?origin=rss",
+    "title": "Will Seta or immigrant organizations lose STEA grants? Minister Rydman does not want to take a direct position",
+    "originalSummary": "Sosiaali- ja terveysministeri Wille Rydmanin mukaan järjestöavustusten jakoa päivitetään poliittisin voimin.",
+    "analysis": "Social and Health Minister Wille Rydman confirmed that a new proposal for distributing NGO grants is being prepared politically, following his dissatisfaction with the civil service proposal allocating funds outside health and functional capacity criteria. Rydman argues that since identities like being a sexual minority or an immigrant are neither illnesses nor functional limitations, organizations strictly centered on these traits may not qualify under core health objectives. Structuring welfare grants strictly around medicalized definitions of health and functional limitations risks excluding preventative and human rights advocacy work that indirectly supports public well-being. While grant criteria should maintain clear accountability and relevance to public health outcomes, defining eligibility too narrowly based on literal interpretations of sickness risks politicizing funding allocations and dismantling essential support networks for vulnerable groups.",
+    "publishedAt": "Fri, 04 Dec 2026 17:23:41 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20260194",
     "sourceUrl": "https://yle.fi/a/74-20260194?origin=rss",
     "title": "Housing Construction Collapses to Depression-Era Levels, with No Turnaround in Sight",
@@ -535,17 +546,6 @@
     "analysis": "Teollisuusliitto, Ammattiliitto Pro, and the Wood Products Employers have agreed on a binding national collective labor agreement for the wood-processing industry, marking a partial return to centralized bargaining after a shift toward company-specific deals initiated by Metsäteollisuus ry in 2020. This centralization reduces administrative burdens and transaction costs for both employers and employee representatives who previously found company-level negotiations resource-intensive without yielding proportional added value. A balanced labor market model should support flexible centralized frameworks that lower negotiation overhead while permitting localized adjustments, thereby enhancing operational efficiency and industrial stability in the export-driven forest sector.",
     "publishedAt": "Wed, 18 Nov 2026 13:43:23 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257574",
-    "sourceUrl": "https://yle.fi/a/74-20257574?origin=rss",
-    "title": "Forecasts: Democrat Mary Peltola is Alaska's next senator",
-    "originalSummary": "",
-    "analysis": "Democrat Mary Peltola has won the Senate seat in Alaska, defeating Republican incumbent Dan Sullivan and shifting the projected Senate balance to 56 seats for the Democrats. This electoral outcome highlights the shifting political dynamics in traditionally conservative states and strengthens the legislative majority for the Democratic agenda. Such results underscore the increasing importance of localized candidate appeal over rigid partisan alignments in rural and indigenous-heavy constituencies.",
-    "publishedAt": "Wed, 18 Nov 2026 05:41:33 +0200",
-    "category": "International Politics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
