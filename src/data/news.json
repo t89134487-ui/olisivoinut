@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20260762",
+    "sourceUrl": "https://yle.fi/a/74-20260762?origin=rss",
+    "title": "Greens' Virta: A scoring system must be created for data centers",
+    "originalSummary": "Vihreiden puheenjohtaja Sofia Virta korostaa, että fossiiliset päästöt eivät saa lisääntyä eikä suomalaisen sähkön hinta  nousta.",
+    "analysis": "In an interview on Yle's Ykkösaamu, Green Party leader Sofia Virta proposed creating a scoring system for data center projects in Finland to require that they add sufficient renewable energy capacity without increasing fossil emissions or raising domestic electricity prices. Virta also outlined the Greens' approach to fiscal adjustment under the parliamentary debt brake agreement, advocating for roughly 70 percent tax increases—excluding labor taxation—and 30 percent spending cuts focused on eliminating environmentally harmful business subsidies, such as support for industrial wood burning, rather than reducing funding for education, children, and youth.\n\nEvaluating these proposals involves balancing long-term climate and grid stability objectives against near-term industrial and investment considerations. Supporters of project screening argue that conditioning data center approvals on energy additions protects consumers from price volatility and aligns industrial growth with climate commitments, whereas skeptics may warn that additional regulatory criteria could slow or deter foreign investment. Likewise, shifting public funds away from traditional wood burning toward innovation and carbon sequestration alongside non-labor tax increases is intended to modernize the forestry sector and address fiscal deficits, though it also entails transition challenges for established industries and potential effects on broader economic activity.",
+    "publishedAt": "Sat, 05 Dec 2026 10:52:13 +0200",
+    "category": "Energy and Economics",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20260707",
     "sourceUrl": "https://yle.fi/a/74-20260707?origin=rss",
     "title": "Will Seta or immigrant organizations lose STEA grants? Minister Rydman does not want to take a direct position",
@@ -535,17 +546,6 @@
     "analysis": "The Finnish Parliament extended the temporary border security law allowing the turnback of asylum seekers at the eastern border until the end of 2028, reflecting persistent national security concerns regarding instrumentalized migration. Extending this exceptional legislation is a necessary and efficient measure to protect national sovereignty and manage hybrid threats where traditional asylum procedures can be exploited by foreign actors. This targeted policy tool should be supported as a pragmatic deterrent against hostile border pressure, provided its implementation continues to respect fundamental legal thresholds and human rights obligations.",
     "publishedAt": "Wed, 18 Nov 2026 14:12:53 +0200",
     "category": "Security and Immigration",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257685",
-    "sourceUrl": "https://yle.fi/a/74-20257685?origin=rss",
-    "title": "Forest Industry Returns Partially to Nation-Wide Collective Bargaining",
-    "originalSummary": "Metsäteollisuudessa siirryttiin vuonna 2020 valtakunnallisista työehtosopimuksista yrityskohtaiseen sopimiseen.",
-    "analysis": "Teollisuusliitto, Ammattiliitto Pro, and the Wood Products Employers have agreed on a binding national collective labor agreement for the wood-processing industry, marking a partial return to centralized bargaining after a shift toward company-specific deals initiated by Metsäteollisuus ry in 2020. This centralization reduces administrative burdens and transaction costs for both employers and employee representatives who previously found company-level negotiations resource-intensive without yielding proportional added value. A balanced labor market model should support flexible centralized frameworks that lower negotiation overhead while permitting localized adjustments, thereby enhancing operational efficiency and industrial stability in the export-driven forest sector.",
-    "publishedAt": "Wed, 18 Nov 2026 13:43:23 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
