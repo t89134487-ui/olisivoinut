@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://yle.fi/a/74-20260988",
+    "sourceUrl": "https://yle.fi/a/74-20260988?origin=rss",
+    "title": "Police Suspect Gross Environmental Crime on Fell Damaged by State-Owned Company's ATVs",
+    "originalSummary": "Valtio-omisteinen Kemijoki oy haluaa Ailangantunturille voimalan, jota enemmistö paikallisista vastustaa.",
+    "analysis": "Lapland police have launched a preliminary investigation into suspected gross environmental damage after state-majority-owned Kemijoki Oy used heavy equipment and ATVs for soil research on Ailangantunturi, destroying protected springs in the process. While energy infrastructure projects like pumped-storage hydroelectric plants are crucial for national grid balancing and green transition goals, corporate actors must strictly adhere to environmental laws and permitting processes. Bypassing regulatory frameworks and damaging fragile ecosystems undermines public trust and creates negative externalities that outweigh short-term energy development benefits. Therefore, this project should be halted until rigorous environmental impact assessments are completed and all legal safeguards are respected.",
+    "publishedAt": "Mon, 07 Dec 2026 12:18:34 +0200",
+    "category": "Environment",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20261006",
+    "sourceUrl": "https://yle.fi/a/74-20261006?origin=rss",
+    "title": "EU Relaxes Merger Rules – Aiming to Create Global Giants",
+    "originalSummary": "",
+    "analysis": "The European Union has approved a major overhaul of its merger regulations, relaxing rules on corporate acquisitions to help European companies achieve the scale needed to compete globally with American and Chinese rivals. This policy shift addresses long-standing concerns that overly stringent EU antitrust enforcement has hindered domestic firms from growing into competitive market leaders. While fostering global champions can enhance innovation and economic resilience, caution is required to prevent a reduction in intra-European competition that might harm consumers. Ultimately, this reform should be supported as a necessary adaptation to global economic realities, provided that regulatory oversight remains vigilant against anti-competitive monopolies.",
+    "publishedAt": "Mon, 07 Dec 2026 11:53:33 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260978",
+    "sourceUrl": "https://yle.fi/a/74-20260978?origin=rss",
+    "title": "Analysis: Will Data Centers Become an Election Issue?",
+    "originalSummary": "Kevään vaaleissa kiistellään todennäköisesti datakeskusrakentamisen ehdoista ja sähkölaskusta, kirjoittaa Heikki Valkama.",
+    "analysis": "According to Yle, data center regulation is emerging as a prominent policy debate in Finland ahead of the parliamentary elections. While President Alexander Stubb has expressed support for expanding data center capacity, a Left Alliance-initiated citizens' initiative seeking stricter controls has surpassed 100,000 signatures, and both the Centre Party and Green League leader Sofia Virta have called for moderation. Critics cited by Luontoliitto, Kuntaliitto, and researcher Julia Velkova argue that large technology firms consume cheap renewable electricity and land without delivering commensurate local jobs, potentially crowding out municipal electrification and industrial projects while raising energy costs.\n\nFrom a policy perspective, the debate centers on balancing foreign digital investment against grid stability, environmental protection, and municipal interests. Evaluating tighter conditions on resource usage and corporate transparency—as proposed by parties favoring stricter regulation rather than an outright ban—highlights the trade-off between maintaining an attractive investment climate and safeguarding public infrastructure, a tension that could intensify if winter frosts drive up electricity prices.",
+    "publishedAt": "Mon, 07 Dec 2026 11:03:42 +0200",
+    "category": "Energy and Economic Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20260762",
     "sourceUrl": "https://yle.fi/a/74-20260762?origin=rss",
     "title": "Greens' Virta: A scoring system must be created for data centers",
@@ -513,39 +546,6 @@
     "analysis": "Ride-hailing prices surged in Helsinki due to high demand during the Slush tech conference combined with dynamic pricing models and a shortage of drivers. While dynamic pricing efficiently balances supply and demand in real-time markets, government regulations tightening requirements for part-time drivers exacerbate labor shortages and drive up consumer costs. Regulatory frameworks governing the transport sector should be streamlined to lower barriers for part-time labor, enhancing market flexibility and keeping urban mobility services accessible.",
     "publishedAt": "Thu, 19 Nov 2026 20:35:02 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257759",
-    "sourceUrl": "https://yle.fi/a/74-20257759?origin=rss",
-    "title": "LVV: Kaskinen handled harassment cases inadequately – two employees' health endangered",
-    "originalSummary": "Kahden Kaskisten kaupungilla työskentelevän naisen Lupa- ja valvontavirastolle tekemät valvontapyynnöt koskivat häirintää ja epäasiallista kohtelua.",
-    "analysis": "The Regional State Administrative Agency found that the city of Kaskisten handled harassment allegations against the city manager inadequately, resulting in compromised employee health. While the city has since implemented communication restrictions and ethical guidelines, the initial investigative shortcomings highlight systemic weaknesses in local municipal HR management. Effective workplace safety enforcement requires prompt, impartial investigations and robust accountability mechanisms independent of local political pressures to properly protect municipal employees.",
-    "publishedAt": "Thu, 19 Nov 2026 18:42:47 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257846",
-    "sourceUrl": "https://yle.fi/a/74-20257846?origin=rss",
-    "title": "SDP's Tuppurainen: Finns Party Begs for Attention with Open Racism",
-    "originalSummary": "SDP:n johto tuomitsee perussuomalaisten europarlamentaarikko Sebastian Tynkkysen somejulkaisun.",
-    "analysis": "According to Yle, SDP leadership condemned a social media post by Finns Party MEP Sebastian Tynkkynen targeting SDP MP Nasima Razmyar over her critical remarks on Finland's border security law, with SDP leaders characterizing the rhetoric as overt racism. The clash highlights the intense friction surrounding exceptional border legislation and the conduct of democratic debate. Constructive policy-making on national security requires rigorous scrutiny of statutory proportionality, legal clarity, and human rights compliance rather than personal attacks that erode institutional trust. Maintaining substantive standards of political debate is necessary to ensure controversial security laws receive genuine parliamentary oversight rather than rhetorical polarization.",
-    "publishedAt": "Thu, 19 Nov 2026 11:28:49 +0200",
-    "category": "Domestic Politics",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257643",
-    "sourceUrl": "https://yle.fi/a/74-20257643?origin=rss",
-    "title": "Parliament approved the extension of the border security law until the end of 2028",
-    "originalSummary": "Toistamiseen jatkettu väliaikainen laki mahdollistaa turvapaikanhakijoiden käännyttämisen, jos vieras valtio masinoi heitä Suomen rajalle.",
-    "analysis": "The Finnish Parliament extended the temporary border security law allowing the turnback of asylum seekers at the eastern border until the end of 2028, reflecting persistent national security concerns regarding instrumentalized migration. Extending this exceptional legislation is a necessary and efficient measure to protect national sovereignty and manage hybrid threats where traditional asylum procedures can be exploited by foreign actors. This targeted policy tool should be supported as a pragmatic deterrent against hostile border pressure, provided its implementation continues to respect fundamental legal thresholds and human rights obligations.",
-    "publishedAt": "Wed, 18 Nov 2026 14:12:53 +0200",
-    "category": "Security and Immigration",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
