@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261258",
+    "sourceUrl": "https://yle.fi/a/74-20261258?origin=rss",
+    "title": "Finland sends defense material aid and support for civilian protection to Ukraine",
+    "originalSummary": "Ukrainan presidentti Volodymyr Zelenskyi on tänään tiistaina Suomessa.",
+    "analysis": "Finland has decided to deliver its 36th defense equipment package to Ukraine, valued at approximately 341 million euros, alongside an additional 10 million euros for civilian protection and rescue operations. This substantial commitment underscores Finland's steadfast dedication to European security and regional deterrence against Russian aggression. Sustained military and humanitarian aid is crucial for maintaining Ukraine's defense capabilities and resilience, directly protecting democratic stability in Europe. This policy of robust support should be fully endorsed and continued, as reinforcing Ukraine's defense remains the most effective strategy for deterring broader geopolitical instability and upholding international law.",
+    "publishedAt": "Tue, 08 Dec 2026 13:18:52 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20261117",
     "sourceUrl": "https://yle.fi/a/74-20261117?origin=rss",
     "title": "Analysis: Zelenskyy arrives in Finland at a time when Finnish support for Ukraine is not as unconditional as before",
@@ -537,16 +548,5 @@
     "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257994",
-    "sourceUrl": "https://yle.fi/a/74-20257994?origin=rss",
-    "title": "Analysis: Finns Party Rhetoric Hardens, but Orpo Appears to Have Given Up",
-    "originalSummary": "Onko Orpo vaalien lähestyessä todennut, ettei perussuomalaisille kannata esittää vaatimuksia, jotka eivät johda mihinkään, kysyy politiikan toimittaja Petri Raivio.",
-    "analysis": "According to Yle's analysis, Prime Minister Petteri Orpo has offered a muted response to Finns Party MEP Sebastian Tynkkynen's targeted rhetoric against MP Nasima Razmyar over the border security law, sidestepping the government's formal equality framework. Enforceable standards against discriminatory discourse are essential for institutional credibility and constructive deliberation on critical national security legislation. The government should uphold and systematically apply its agreed equality and conduct commitments across all party representatives, ensuring accountability rather than relying on technical jurisdictional exceptions.",
-    "publishedAt": "Thu, 19 Nov 2026 20:18:47 +0200",
-    "category": "Governance",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
   }
 ]
