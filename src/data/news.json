@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261343",
+    "sourceUrl": "https://yle.fi/a/74-20261343?origin=rss",
+    "title": "What Zelenskyy's visit to Finland was like: 10 million euros in support for Ukraine's civil defense shelters",
+    "originalSummary": "Ukrainan presidenttiparin Suomen-vierailu oli ohjelmantäyteinen.",
+    "analysis": "According to Yle, Finnish Prime Minister Petteri Orpo announced that Finland will provide 10 million euros to develop civil defense shelters in Ukraine, alongside an upcoming government decision on a 340-million-euro military aid package. Orpo highlighted the need to protect civilians in settings such as hospitals and kindergartens, while Ukrainian President Volodymyr Zelenskyy told the Finnish Parliament that the outcome of the war directly impacts European security and Russia's neighbors. Directing funds toward permanent and mobile shelters targets immediate civilian safety needs and leverages Finnish expertise in civil defense, while military aid supports Ukraine's defense capacity. At the same time, sustained foreign assistance entails ongoing budgetary commitments and requires careful oversight to ensure resources are delivered effectively alongside domestic fiscal priorities.",
+    "publishedAt": "Tue, 08 Dec 2026 19:34:41 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20261349",
+    "sourceUrl": "https://yle.fi/a/74-20261349?origin=rss",
+    "title": "Analysis: Zelenskyy and Orpo disagree, even though they say they agree",
+    "originalSummary": "Presidentti Zelenskyin ja pääministeri Orpon lausunnoissa Ukrainan laivaiskuista on ilmeinen ristiriita, kirjoittaa politiikan toimittaja Petri Raivio.",
+    "analysis": "According to a Yle analysis, Finnish Prime Minister Petteri Orpo and President Alexander Stubb stated that Ukraine should refrain from conducting strikes in the Baltic Sea, even in international waters, while simultaneously announcing 10 million euros in Finnish funding for Ukrainian bomb shelters. In contrast, Ukrainian President Volodymyr Zelenskyy maintained that strikes against Russian military targets at sea constitute legitimate self-defense, a position echoed by Estonian Prime Minister Kristen Michal, who argued that targeting vessels carrying weapons and ammunition is justified.\n\nThis divergence highlights a complex policy tension between regional maritime stability and wartime defense priorities. From the Finnish leadership's perspective as described by Yle, discouraging military escalation in the Gulf of Finland protects vital European shipping routes, reduces the risk of oil spills, and prevents the conflict from spilling across Finland's borders. Meanwhile, the Ukrainian and Estonian viewpoints underscore the strategic importance of disrupting Russian military supply lines, demonstrating how differing geographic risks and security assessments shape allied interpretations of international law and defensive action.",
+    "publishedAt": "Tue, 08 Dec 2026 19:03:23 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20261258",
     "sourceUrl": "https://yle.fi/a/74-20261258?origin=rss",
     "title": "Finland sends defense material aid and support for civilian protection to Ukraine",
@@ -523,28 +545,6 @@
     "originalSummary": "Sebastian Tynkkynen julkaisi keskiviikkona sosiaalisessa mediassa päivityksen, jossa hän kritisoi kovin sanoin Razmyaria ja tämän rajaturvallisuuslakia koskevaa kannanottoa.",
     "analysis": "SDP Vice Chair Nasima Razmyar has filed a police report regarding social media statements made by Finns Party MEP Sebastian Tynkkynen, which criticized her stance on border security legislation and called for her removal from Finland. This incident highlights the deteriorating boundaries of political discourse and the legal thresholds of hate speech within Finnish politics.\n\nProtecting elected officials from targeted harassment and vitriolic campaigns is essential for maintaining a functioning democratic society where diverse viewpoints can be expressed without fear. While robust political criticism must remain protected, delegitimizing political opponents through dehumanizing rhetoric erodes institutional trust and should be decisively addressed through established legal frameworks to preserve democratic integrity.",
     "publishedAt": "Fri, 20 Nov 2026 17:40:42 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20250562",
-    "sourceUrl": "https://yle.fi/a/74-20250562?origin=rss",
-    "title": "Entrepreneur Takes Tampere to Court Over Library Cafe Procurement: Bun Size Not Defined Accurately Enough",
-    "originalSummary": "Kilpailutuksen hävinnyt yrittäjä kritisoi tarjouspyynnön epämääräisyyttä. Kaupunki vaatii valituksen hylkäämistä ja tuhansien eurojen oikeuskulujen maksamista.",
-    "analysis": "The dispute over Tampere's public library cafe procurement highlights challenges in municipal contracting and the tension between small local vendors and large catering corporations. While precise definitions in public tenders are essential to ensure fair competition and comparable bids, overly bureaucratic requirements can stifle market efficiency. The city's reliance on broader industry standards appears reasonable given that the financial risk rests with the operator, but procurement processes must maintain high transparency to prevent legal friction. Public bodies should refine tender specifications to balance administrative simplicity with clear quality benchmarks, minimizing costly litigation while ensuring value for taxpayers.",
-    "publishedAt": "Fri, 20 Nov 2026 10:48:52 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257490",
-    "sourceUrl": "https://yle.fi/a/74-20257490?origin=rss",
-    "title": "Janakkala bans gambling advertisements in municipal facilities - municipalities prepare for advertising growth",
-    "originalSummary": "Janakkala kieltää rahapelimainonnan omilla alueillaan. Helsingissä ja Lahdessa on tehty valtuustoaloitteet mainonnan rajoittamisesta.",
-    "analysis": "The municipality of Janakkala has banned gambling advertisements in its facilities and outdoor areas ahead of the opening of the competitive gambling market next summer, with several other Finnish cities considering similar restrictions. While local municipal bans have a limited scope regarding private or commercial spaces, they serve as a proactive preventive measure against gambling harms, particularly protecting minors. Municipalities should be supported in implementing these localized advertising restrictions to safeguard public health, as the impending market opening threatens to significantly increase the visibility and normalization of gambling promotion.",
-    "publishedAt": "Fri, 20 Nov 2026 09:32:49 +0200",
     "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
