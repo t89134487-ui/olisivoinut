@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261117",
+    "sourceUrl": "https://yle.fi/a/74-20261117?origin=rss",
+    "title": "Analysis: Zelenskyy arrives in Finland at a time when Finnish support for Ukraine is not as unconditional as before",
+    "originalSummary": "Kun sota on tullut lähemmäs, Ukrainan toiminnalle on alettu panna rajoja, kirjoittaa Ylen Nato-erikoistoimittaja Maria Stenroos.",
+    "analysis": "According to Yle's analysis and recent statements by President Alexander Stubb and Foreign Minister Elina Valtonen, Finland has shifted its foreign policy by advising Ukraine against striking Russian vessels in international waters and placing greater emphasis on domestic defense and economic considerations in its aid posture. While Finland continues to lead a 16-nation coalition supporting Ukrainian civil defense shelters, Kiel Institute figures cited by Yle indicate that Finland's military and financial contributions trail behind neighboring Nordic countries, as Helsinki retains modern defense equipment and favors aid mechanisms that benefit domestic industry.\n\nFrom a policy standpoint, this recalibration reflects the tension between maintaining solidarity with Ukraine and protecting national vulnerabilities, given that 95 percent of Finland's foreign trade moves by sea through Baltic ports. Emphasizing maritime security and fiscal sustainability helps mitigate immediate economic and escalation risks near Finnish waters, whereas restricting Ukrainian operations at sea narrows Kyiv's capacity to target Russian military logistics and oil revenues. Navigating these competing priorities requires weighing short-term national security and budgetary constraints against the long-term strategic objective of weakening Russia's war effort.",
+    "publishedAt": "Tue, 08 Dec 2026 01:38:46 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20254891",
+    "sourceUrl": "https://yle.fi/a/74-20254891?origin=rss",
+    "title": "When War Veterans Had to Seek Justice Through Direct Action – 'This Matter Will Be Resolved Now'",
+    "originalSummary": "Lapin sota pulpahti jälleen pintaan Aku Louhimiehen elokuvan myötä. Tuore kirja kertoo, että sodalla on ollut yllättävänkin kauas ulottuvia vaikutuksia.",
+    "analysis": "According to Yle and political science associate professor Tapio Nykänen, the 1979 fur-hat delegation of Lapland war veterans and residents resorted to non-violent direct action at the Ministry of Justice after decades of stalled legal proceedings over lost migratory fish stocks caused by the Isohaara hydroelectric dam. Following intervention by President Urho Kekkonen, the Finnish government enacted an exceptional compensation law in December 1979. While local representatives such as Timo Hannula and Jaakko Ylitalo sought official recognition of state and corporate responsibility alongside rapid restitution, the state, energy companies, and later the 1982 Water Court of Appeal maintained differing legal interpretations regarding underlying fishing rights. As Nykänen assesses, this legislative compromise broke a prolonged judicial deadlock and offered symbolic acknowledgment, yet dividing modest payments among roughly 20,000 recipients neither matched the long-term economic losses nor restored the Kemijoki river's fish populations, highlighting the limitations of retrospective financial settlements compared to ecological or structural remedies.",
+    "publishedAt": "Mon, 07 Dec 2026 20:20:19 +0200",
+    "category": "Environmental Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20260988",
     "sourceUrl": "https://yle.fi/a/74-20260988?origin=rss",
     "title": "Police Suspect Gross Environmental Crime on Fell Damaged by State-Owned Company's ATVs",
@@ -526,27 +548,5 @@
     "category": "Governance",
     "isFromSummary": false,
     "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257945",
-    "sourceUrl": "https://yle.fi/a/74-20257945?origin=rss",
-    "title": "A-Talk tonight: Discussion on security and citizens' rights – join the chat!",
-    "originalSummary": "Poliitikot keskustelevat siitä, miten paljon valtuuksia viranomaisille pitäisi antaa turvallisuusuhkien torjumiseksi. Osallistu chattiin 20.45 alkaen!",
-    "analysis": "Politicians are debating the balance between granting increased powers to authorities for counterterrorism and security threats versus safeguarding fundamental citizens' rights. Expanding state surveillance and executive powers requires rigorous necessity and proportionality tests to prevent mission creep and civil liberties erosion. While modern security challenges demand agile state responses, permanent expansions of authority must be strictly sunsetted and subjected to robust parliamentary oversight to maintain public trust and constitutional integrity.",
-    "publishedAt": "Thu, 19 Nov 2026 20:39:39 +0200",
-    "category": "Security and Legal Policy",
-    "isFromSummary": true,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258023",
-    "sourceUrl": "https://yle.fi/a/74-20258023?origin=rss",
-    "title": "Bolt Ride Prices Jumped Significantly in Helsinki",
-    "originalSummary": "Syynä ovat tuhansia kävijöitä houkutellut kasvuyritystapahtuma Slush ja Boltin dynaaminen hinnoittelu.",
-    "analysis": "Ride-hailing prices surged in Helsinki due to high demand during the Slush tech conference combined with dynamic pricing models and a shortage of drivers. While dynamic pricing efficiently balances supply and demand in real-time markets, government regulations tightening requirements for part-time drivers exacerbate labor shortages and drive up consumer costs. Regulatory frameworks governing the transport sector should be streamlined to lower barriers for part-time labor, enhancing market flexibility and keeping urban mobility services accessible.",
-    "publishedAt": "Thu, 19 Nov 2026 20:35:02 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
