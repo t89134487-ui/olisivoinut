@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261380",
+    "sourceUrl": "https://yle.fi/a/74-20261380?origin=rss",
+    "title": "Economic growth requires raising the level of education and productive allocation of labor, says the Bank of Finland",
+    "originalSummary": "Suomen työmarkkinat sopeutuvat heikosti taloudellisiin muutoksiin, todetaan Suomen Pankin raportissa.",
+    "analysis": "According to a Bank of Finland report and Governor Olli Rehn, Finland's long-term economic growth requires raising higher education attainment—currently below 40 percent among 25–34-year-olds compared to over 50 percent in other Nordic countries—and allocating labor more productively. The central bank recommends increasing university starting places in natural sciences and technology, strengthening adult education and continuous learning, and curbing youth unemployment to mitigate structural unemployment. Redirecting education capacity toward innovation-driven fields rather than current short-term labor needs aims to stimulate technological productivity and shape future industries, though it also entails fiscal costs and forecasting risks if future market demands evolve unexpectedly. Combining targeted expansion in technology and science education with continuous adult retraining addresses both long-term human capital deficits and labor market adaptability.",
+    "publishedAt": "Wed, 09 Dec 2026 07:00:48 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20261208",
+    "sourceUrl": "https://yle.fi/a/74-20261208?origin=rss",
+    "title": "Why did Zelenskyy attend a meeting where others were remote? Experts: Zelenskyy got what he wanted",
+    "originalSummary": "Zelenskyin vierailu lähettää viestejä niin Venäjälle kuin kotimaahankin, arvioivat asiantuntijat.",
+    "analysis": "Yle reports that Finnish Prime Minister Petteri Orpo announced a new 10 million euro contribution for mobile civil defense shelters in Ukraine during a Vantaa coalition summit attended by President Volodymyr Zelenskyy, bringing total coalition funding to over 100 million euros. Simultaneously, Yle notes debate surrounding Finnish President Alexander Stubb's statement urging Ukraine to halt strikes on Russian vessels in the Baltic Sea, even in international waters.\n\nAccording to Nordic West Office CEO Charly Salonius-Pasternak and Finnish Institute of International Affairs researcher Tyyne Karjalainen, Stubb's remarks risk questioning Ukraine's legal right to self-defense and prompting similar restrictions elsewhere in Europe, though Zelenskyy's visit signaled that bilateral relations remain intact. From a policy perspective, funding civil defense infrastructure addresses an urgent humanitarian need in a way that broadens coalition participation, while managing Baltic Sea escalation risks requires balancing regional security interests against maintaining consistent allied support for Ukraine's defensive capabilities.",
+    "publishedAt": "Wed, 09 Dec 2026 06:30:35 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20261343",
     "sourceUrl": "https://yle.fi/a/74-20261343?origin=rss",
     "title": "What Zelenskyy's visit to Finland was like: 10 million euros in support for Ukraine's civil defense shelters",
@@ -524,28 +546,6 @@
     "analysis": "SDP chair Antti Lindtman proposed a fifty-fifty economic adjustment plan balancing spending cuts and tax revenue, while protecting low- and middle-income earners, social security indices, and pensions, alongside targeted growth investments for startups. Balancing fiscal consolidation with social protection is pragmatic, but relying on broad tax increases without detailed structural reforms risks undermining competitiveness. The proposal should be supported conditionally, provided that the revenue-raising measures avoid stifling economic dynamism and are matched by verifiable spending restraint.",
     "publishedAt": "Sat, 21 Nov 2026 14:47:31 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20256762",
-    "sourceUrl": "https://yle.fi/a/74-20256762?origin=rss",
-    "title": "Centre Party Influencers: No Government With These Figures",
-    "originalSummary": "Pelkkä puheenjohtajan pitäminen kivana kaljaseurana ei käännä keskustan kannatusta lentoon, kentällä katsotaan.",
-    "analysis": "A recent internal survey reveals that a significant portion of Finland's Centre Party opposes entering government coalition talks if their current low polling numbers around 12 percent persist, fearing a dilution of their political identity as an apoplectic junior partner. Participating in a coalition with such weak electoral leverage risks locking the party into compromise positions without sufficient influence to shape major reforms, particularly regarding regional welfare and economic policy. The Centre Party should focus on rebuilding a distinct, constructive opposition profile centered on pragmatic societal solutions rather than prematurely binding itself to government responsibilities from a position of electoral weakness.",
-    "publishedAt": "Sat, 21 Nov 2026 07:00:39 +0200",
-    "category": "Politics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258206",
-    "sourceUrl": "https://yle.fi/a/74-20258206?origin=rss",
-    "title": "Nasima Razmyar Files a Criminal Report on Sebastian Tynkkynen's Remarks",
-    "originalSummary": "Sebastian Tynkkynen julkaisi keskiviikkona sosiaalisessa mediassa päivityksen, jossa hän kritisoi kovin sanoin Razmyaria ja tämän rajaturvallisuuslakia koskevaa kannanottoa.",
-    "analysis": "SDP Vice Chair Nasima Razmyar has filed a police report regarding social media statements made by Finns Party MEP Sebastian Tynkkynen, which criticized her stance on border security legislation and called for her removal from Finland. This incident highlights the deteriorating boundaries of political discourse and the legal thresholds of hate speech within Finnish politics.\n\nProtecting elected officials from targeted harassment and vitriolic campaigns is essential for maintaining a functioning democratic society where diverse viewpoints can be expressed without fear. While robust political criticism must remain protected, delegitimizing political opponents through dehumanizing rhetoric erodes institutional trust and should be decisively addressed through established legal frameworks to preserve democratic integrity.",
-    "publishedAt": "Fri, 20 Nov 2026 17:40:42 +0200",
-    "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
