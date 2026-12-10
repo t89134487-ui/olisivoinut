@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261668",
+    "sourceUrl": "https://yle.fi/a/74-20261668?origin=rss",
+    "title": "Orpo Comments on Chancellor of Justice Rulings: Justice Prevailed",
+    "originalSummary": "Oikeuskansleri katsoo, että pääministeri Petteri Orpo (kok.) ei ollut esteellinen Helsingin Garden-hankkeen tukea ja Valmet Automotiven pelastamista koskevissa päätöksissä.",
+    "analysis": "Prime Minister Petteri Orpo was cleared by the Chancellor of Justice regarding potential conflicts of interest in the conditional funding for Helsinki's Garden arena and the rescue of Valmet Automotive. The rulings confirm that campaign financing from connected parties did not create disqualifying biases. Upholding strict ethical standards while allowing pragmatic state intervention for major employment crises is essential for maintaining public trust. To balance economic necessity with transparency, the government should establish clearer, standardized guidelines for regional and industrial support measures to preemptively eliminate accusations of undue influence.",
+    "publishedAt": "Thu, 10 Dec 2026 11:40:26 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20261380",
     "sourceUrl": "https://yle.fi/a/74-20261380?origin=rss",
     "title": "Economic growth requires raising the level of education and productive allocation of labor, says the Bank of Finland",
@@ -535,17 +546,6 @@
     "analysis": "UN climate negotiations have stalled as a draft agreement omitted references to phasing out fossil fuels, prompting strong pushback from Finland and the EU. Omitting explicit phase-out targets undermines the credibility and long-term effectiveness of global climate commitments, rendering agreements toothless against rising temperatures. Maintaining firm baseline requirements for fossil fuel reduction is essential to ensure policy coherence and drive necessary economic transitions across member states.",
     "publishedAt": "Sat, 21 Nov 2026 15:51:04 +0200",
     "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258255",
-    "sourceUrl": "https://yle.fi/a/74-20258255?origin=rss",
-    "title": "Lindtman Outlines SDP's Economic Line: Half of Adjustment from Spending Cuts, Half from Taxation",
-    "originalSummary": "SDP:n Lindtman vakkuutti puheessaan, ettei puolue aio esittää indeksileikkauksia sosiaaliturvaan ja ryöpytti jälleen perussuomalaisia.",
-    "analysis": "SDP chair Antti Lindtman proposed a fifty-fifty economic adjustment plan balancing spending cuts and tax revenue, while protecting low- and middle-income earners, social security indices, and pensions, alongside targeted growth investments for startups. Balancing fiscal consolidation with social protection is pragmatic, but relying on broad tax increases without detailed structural reforms risks undermining competitiveness. The proposal should be supported conditionally, provided that the revenue-raising measures avoid stifling economic dynamism and are matched by verifiable spending restraint.",
-    "publishedAt": "Sat, 21 Nov 2026 14:47:31 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
