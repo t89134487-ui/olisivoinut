@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262049",
+    "sourceUrl": "https://yle.fi/a/74-20262049?origin=rss",
+    "title": "Valtonen: Russia will not be admitted to the Ice Hockey World Championships",
+    "originalSummary": "EU-maat pääsivät perjantaina sopuun uusista pakotteista. Valtonen vahvisti niiden tarkoittavan, että Venäjä ei pääse jääkiekon MM-kisoihin.",
+    "analysis": "According to Yle, Finnish Foreign Minister Elina Valtonen stated that new EU sanctions prohibiting Russian athletes from competing under the Russian flag will prevent Russia from participating in the upcoming Ice Hockey World Championships in Germany. Valtonen described the measure, announced by European Commission President Ursula von der Leyen, as a necessary countermeasure against Russia's actions and hybrid operations, while also noting that EU member states have not reached agreement on a complete ban on Russian tourist visas and welcoming potential short ceasefires in Ukraine. From a policy perspective, supporters argue that banning national representation in major sporting events reinforces diplomatic isolation and aligns EU-wide rules with Finland's stricter stance. At the same time, policy assessments often highlight that symbolic restrictions and partial visa limits have constrained direct leverage over military decisions and depend heavily on consistent enforcement across all member states to remain credible and effective.",
+    "publishedAt": "Sat, 12 Dec 2026 09:37:46 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20261951",
+    "sourceUrl": "https://yle.fi/a/74-20261951?origin=rss",
+    "title": "EU delegation visited the eastern border in Lapland and gained insight into Finland's pressure as Russia's neighbor",
+    "originalSummary": "Mepit vierailivat Ivalossa samaan aikaan kun käydään EU:n budjettineuvotteluita. Niissä Suomelle on väläytelty miljardin euron lisärahaa rajaturvallisuuteen.",
+    "analysis": "According to Yle, Finnish MEP Mika Aaltola stated after leading an EU parliamentary delegation to Lapland that Finland anticipates a larger recipient role in the upcoming EU budget, advocating for funding toward both physical border security and northern civil structures such as healthcare and police response times. From an economic and strategic standpoint, pairing hard security with civil resilience addresses the practical vulnerabilities of sparsely populated border regions, though EU states without a Russian border compete for the same finite resources. Evaluating the proposal objectively, directing EU funds toward dual-purpose regional resilience can strengthen external border management, provided that strict allocation criteria separate geopolitical security needs from standard national public spending.",
+    "publishedAt": "Sat, 12 Dec 2026 09:25:14 +0200",
+    "category": "EU Policy and Security",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20261668",
     "sourceUrl": "https://yle.fi/a/74-20261668?origin=rss",
     "title": "Orpo Comments on Chancellor of Justice Rulings: Justice Prevailed",
@@ -523,28 +545,6 @@
     "originalSummary": "Ilmastokokous Turkissa päättyi tuloksettomana, koska kuilu öljymaiden ja muiden maiden välillä ratkesi liian suureksi, kirjoittaa ympäristötoimittaja Jenni Frilander.",
     "analysis": "The latest UN climate conference stalled without a consensus final text due to petrostate resistance against phasing out fossil fuels and attempts by several countries to delay critical scientific assessments. This stalemate highlights the fundamental vulnerability of consensus-based international diplomacy, where a small group of obstructive nations can block vital global progress. To safeguard effective climate action, the negotiating framework should transition from strict unanimity toward majority-based decision-making models to prevent obstructionism from undermining necessary global emissions targets.",
     "publishedAt": "Sun, 22 Nov 2026 16:59:10 +0200",
-    "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257949",
-    "sourceUrl": "https://yle.fi/a/74-20257949?origin=rss",
-    "title": "Pekka Juntti's Column: Data Centers Running on AI Require an Insane Amount of Wind Power in Finnish Forests",
-    "originalSummary": "Kuinka paljon tekoälyä ja sitä pyörittäviä datakeskuksia tarvitsemme – pärjäisimmekö mitenkään vähemmällä, Juntti kysyy.",
-    "analysis": "The column critiques the rapid expansion of energy-intensive data centers in Finland driven by the artificial intelligence boom, warning of severe environmental impacts on forests and communities due to unregulated wind power construction. While digitalization offers productivity gains, unchecked data center expansion risks straining energy infrastructure and degrading natural landscapes for questionable societal return. Policymakers should strictly regulate and prioritize energy-intensive industrial projects to balance technological growth with environmental preservation.",
-    "publishedAt": "Sun, 22 Nov 2026 06:45:35 +0200",
-    "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258274",
-    "sourceUrl": "https://yle.fi/a/74-20258274?origin=rss",
-    "title": "Climate Summit Dragging Into Tomorrow – EU Demands Inclusion of Phase-out of Fossil Fuels in Decision",
-    "originalSummary": "Öljymaiden toiveesta fossiilikirjaus poistettiin. Se sai monet maat takajaloilleen.",
-    "analysis": "UN climate negotiations have stalled as a draft agreement omitted references to phasing out fossil fuels, prompting strong pushback from Finland and the EU. Omitting explicit phase-out targets undermines the credibility and long-term effectiveness of global climate commitments, rendering agreements toothless against rising temperatures. Maintaining firm baseline requirements for fossil fuel reduction is essential to ensure policy coherence and drive necessary economic transitions across member states.",
-    "publishedAt": "Sat, 21 Nov 2026 15:51:04 +0200",
     "category": "Environment",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
