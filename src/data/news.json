@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261298",
+    "sourceUrl": "https://yle.fi/a/74-20261298?origin=rss",
+    "title": "Teacher says they were reprimanded for wanting to give a student a failing grade – this is how teachers are pressured into giving mercy passes",
+    "originalSummary": "Monet peruskoulun opettajat kokevat painetta antaa heikosti pärjääville oppilaille arvosanan viisi, vaikka oppilaan taidot eivät siihen riittäisi.",
+    "analysis": "According to Yle, Finland's Parliament passed a Basic Education Act reform establishing uniform national minimum competence criteria, which Prime Minister Petteri Orpo states will prevent students from advancing on undeserved passing grades. Preliminary survey results from the University of Eastern Finland show that over a third of surveyed teachers have granted passing grades despite insufficient skills, often under pressure from school leadership, support staff, or parents.\n\nWhile researcher Leea Lakka notes that clearer national criteria could give teachers stronger backing to enforce standards, she and several teachers interviewed by Yle caution that requiring students to repeat a grade over a single failed subject may increase the temptation to issue mercy passes. Teachers Niklas Koppatz and Ilona Ruiz also raise economic and pedagogical concerns, pointing out that funding an extra school year at roughly 12,000 euros per student reduces resources that could hire support teachers, and that repeating a grade can damage motivation. Ultimately, the policy's effectiveness depends on balancing firmer assessment standards with adequate classroom support for struggling learners.",
+    "publishedAt": "Sun, 13 Dec 2026 05:30:35 +0200",
+    "category": "Education Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20262049",
     "sourceUrl": "https://yle.fi/a/74-20262049?origin=rss",
     "title": "Valtonen: Russia will not be admitted to the Ice Hockey World Championships",
@@ -535,17 +546,6 @@
     "analysis": "Former Finnish MP Ano Turtiainen, who fled to Russia amid severe financial crimes and debt charges, has been utilized by Russian state media as a marginal tool for anti-Western propaganda. While framed in Russia as a victim of political persecution, security and political experts note his actual influence and access to valuable intelligence are virtually nonexistent. From a political and strategic standpoint, utilizing compromised and irrelevant foreign figures degrades the credibility of international information operations. Russia's reliance on secondary actors like Turtiainen underscores a scarcity of legitimate Western sympathizers, rendering such propaganda efforts inefficient and ultimately futile in shaping foreign policy or public opinion in Finland.",
     "publishedAt": "Sun, 22 Nov 2026 19:36:38 +0200",
     "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258140",
-    "sourceUrl": "https://yle.fi/a/74-20258140?origin=rss",
-    "title": "Analysis: \"The worst climate conference ever\" ultimately collapsed under its own impossibility",
-    "originalSummary": "Ilmastokokous Turkissa päättyi tuloksettomana, koska kuilu öljymaiden ja muiden maiden välillä ratkesi liian suureksi, kirjoittaa ympäristötoimittaja Jenni Frilander.",
-    "analysis": "The latest UN climate conference stalled without a consensus final text due to petrostate resistance against phasing out fossil fuels and attempts by several countries to delay critical scientific assessments. This stalemate highlights the fundamental vulnerability of consensus-based international diplomacy, where a small group of obstructive nations can block vital global progress. To safeguard effective climate action, the negotiating framework should transition from strict unanimity toward majority-based decision-making models to prevent obstructionism from undermining necessary global emissions targets.",
-    "publishedAt": "Sun, 22 Nov 2026 16:59:10 +0200",
-    "category": "Environment",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
