@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262382",
+    "sourceUrl": "https://yle.fi/a/74-20262382?origin=rss",
+    "title": "Parliament Votes on Amending the Constitution",
+    "originalSummary": "Muutos koskee kotirauhaa ja luottamuksellisen viestinnän suojaa.",
+    "analysis": "According to Yle, the Finnish Parliament is holding an urgent vote to amend the constitutional protection of privacy, enabling authorities to conduct intelligence surveillance on communications prior to any concrete criminal suspicion. While modern national security concerns and evolving threats present a compelling case for updating intelligence capabilities, diluting constitutional privacy protections carries profound risks for civil liberties. Advancing such legislation should be supported only alongside rigorous, independent judicial oversight and narrowly defined thresholds to prevent unwarranted state overreach.",
+    "publishedAt": "Tue, 15 Dec 2026 02:11:50 +0200",
+    "category": "Justice",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262376",
+    "sourceUrl": "https://yle.fi/a/74-20262376?origin=rss",
+    "title": "Taxpayers' Association Wage Tax Comparison: Finnish Taxation Does Not Incentivize Middle-Income Earners to Strive for Higher-Paid Work",
+    "originalSummary": "Samasta vuositulosta jää Suomessa liki 3 900 euroa vähemmän käteen kuin Ruotsissa, kertoo Veronmaksajain Keskusliitto.",
+    "analysis": "According to Yle and an international comparison by the Taxpayers' Association of Finland (Veronmaksajain Keskusliitto), Finland taxes a middle-income earner making 54,000 euros annually at a rate 3.5 percentage points above the 17-country peer average and 7.2 percentage points higher than Sweden, with a marginal tax rate of roughly 48 percent starting at 37,000 euros. The association's chief economist, Mikael Kirkko-Jaakkola, argues that these rates weaken incentives to pursue more demanding, higher-paid roles and create a tax advantage for automation and artificial intelligence over human labor. In policy terms, lowering marginal tax rates on middle incomes is seen by proponents as a way to encourage labor supply, reward career progression, and align Finland's tax competitiveness with Nordic peers. Conversely, Finland's labor taxation underpins comprehensive public services and social security, meaning any reassessment of income tax levels must weigh potential improvements in work incentives against fiscal sustainability and the financing of the welfare state.",
+    "publishedAt": "Tue, 15 Dec 2026 01:00:35 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20261298",
     "sourceUrl": "https://yle.fi/a/74-20261298?origin=rss",
     "title": "Teacher says they were reprimanded for wanting to give a student a failing grade – this is how teachers are pressured into giving mercy passes",
@@ -524,28 +546,6 @@
     "analysis": "Thousands of legal disputes are currently overwhelming Finnish courts as consumers demand the moderation of unfair consumer credit terms and the return of illegal loan costs. Regulatory oversight has evidently failed to prevent widespread predatory lending practices, necessitating a firmer enforcement framework. To protect vulnerable borrowers and uphold market integrity, the state must strengthen supervisory mechanisms and ensure swift legal recourse against unlawful lending.",
     "publishedAt": "Mon, 23 Nov 2026 12:03:14 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258379",
-    "sourceUrl": "https://yle.fi/a/74-20258379?origin=rss",
-    "title": "WWF Survey: Over half of Finns want a price for nature damage",
-    "originalSummary": "Hieman yli puolet kyselyn vastaajista tiedosti, että suomalaisten aiheuttama luonnonvarojen kulutus ylittää luonnon kantokyvyn rajat.",
-    "analysis": "A recent WWF survey reveals that over half of Finns support pricing natural resource damage despite potential everyday cost increases, reflecting a growing public awareness of ecological limits. Implementing economic mechanisms like resource pricing corrects market failures by internalizing environmental costs, aligning consumer behavior with ecological sustainability. Such policies should be supported as an efficient way to curb overconsumption, provided the revenue mechanisms are designed to prevent regressive economic impacts on low-income households.",
-    "publishedAt": "Mon, 23 Nov 2026 02:29:57 +0200",
-    "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257221",
-    "sourceUrl": "https://yle.fi/a/74-20257221?origin=rss",
-    "title": "Ano Turtiainen Pretends to Be an Important Political Figure – Researcher Considers Him a Tool for Propaganda",
-    "originalSummary": "Venäjälle muuttanut ex-kansanedustaja julkaisee Youtube-videoita, joissa hän kehuu Venäjän politiikkaa.",
-    "analysis": "Former Finnish MP Ano Turtiainen, who fled to Russia amid severe financial crimes and debt charges, has been utilized by Russian state media as a marginal tool for anti-Western propaganda. While framed in Russia as a victim of political persecution, security and political experts note his actual influence and access to valuable intelligence are virtually nonexistent. From a political and strategic standpoint, utilizing compromised and irrelevant foreign figures degrades the credibility of international information operations. Russia's reliance on secondary actors like Turtiainen underscores a scarcity of legitimate Western sympathizers, rendering such propaganda efforts inefficient and ultimately futile in shaping foreign policy or public opinion in Finland.",
-    "publishedAt": "Sun, 22 Nov 2026 19:36:38 +0200",
-    "category": "Foreign Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
