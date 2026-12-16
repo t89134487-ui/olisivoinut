@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262797",
+    "sourceUrl": "https://yle.fi/a/74-20262797?origin=rss",
+    "title": "Wolf Dispute Heats Up Again: Sari Essayah Strongly Denies Concealing EU Letter",
+    "originalSummary": "Europarlamentaarikko Ville Niinistö syytti ministeriötä salailusta, ministeri Sari Essayah kiisti salailun.",
+    "analysis": "According to Yle, Minister Sari Essayah defended Finland's wolf population target of 273 individuals against criticism from MEP Ville Niinistö and the European Commission, who argue the threshold should be closer to 500. While the ministry seeks to manage socioeconomic friction and pack genetics through population management hunting, setting targets below peer-reviewed scientific consensus invites EU legal sanctions and undermines conservation objectives. Finland's wildlife policy should be improved by realigning its baseline population targets with empirical ecological research, relying on targeted permits for nuisance animals rather than broad cull quotas to balance rural interests with legal compliance.",
+    "publishedAt": "Wed, 16 Dec 2026 20:50:35 +0200",
+    "category": "Environment",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262787",
+    "sourceUrl": "https://yle.fi/a/74-20262787?origin=rss",
+    "title": "Massive Free Trade Area Created – Two Billion People and a Quarter of Global Trade",
+    "originalSummary": "EU vahvistaa asemaansa globaalissa kaupankäynnissä.",
+    "analysis": "According to reporting by Yle and international news agencies, the European Union and India have concluded a landmark free trade agreement aimed at eliminating tariffs on industrial goods, machinery, and agricultural products across a combined market of two billion people. In an era marked by protectionist tendencies in the United States and trade friction with China, expanding bilateral access to fast-growing emerging markets is economically sound and structurally necessary for export-dependent EU economies, including Finland. The agreement warrants broad support as it diversifies critical supply chains and strengthens European competitiveness, provided regulatory safeguards and level-playing-field provisions are rigorously monitored during implementation.",
+    "publishedAt": "Wed, 16 Dec 2026 17:52:24 +0200",
+    "category": "Trade Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262740",
+    "sourceUrl": "https://yle.fi/a/74-20262740?origin=rss",
+    "title": "Dispute Erupted Mid-Hunt as the EU Questioned Finland's Wolf Calculations – Here Is What It Is About",
+    "originalSummary": "Tämän talven metsästyskiintiön susista on valtaosa jo ammuttu.",
+    "analysis": "According to reporting by Yle, the European Commission and scientific researchers have challenged Finland's Ministry of Agriculture and Forestry over its quota-based wolf hunting policy, questioning the scientific validity of setting a minimum viable population threshold of 273 wolves. While Minister Sari Essayah defends the policy by pointing out that autumn counts exceed 500 individuals and arguing for balanced rural coexistence, researchers from institutions like the University of Oulu warn that current hunting quotas risk further fragmenting the population and impeding vital genetic exchange. Balancing wildlife management with biodiversity protection requires transparent risk assessment; rather than relying on contentious minimum thresholds, the policy should be improved by directly aligning quota decisions with independent genetic research and cross-border ecological viability criteria.",
+    "publishedAt": "Wed, 16 Dec 2026 17:32:49 +0200",
+    "category": "Environment",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262667",
     "sourceUrl": "https://yle.fi/a/74-20262667?origin=rss",
     "title": "President Stubb warned of a catastrophe – AI superpowers China and the United States do not support Finland's appeal",
@@ -513,39 +546,6 @@
     "analysis": "The opposition SDP presented an alternative budget aiming to curb future healthcare expenditure growth through productivity enhancements rather than service cuts, sparking a debate with Social Affairs and Health Minister Wille Rydman, who dismissed the approach as politically motivated. While efficiency-driven reforms are theoretically preferable to arbitrary service reductions in healthcare, achieving over a billion euros in savings purely through administrative and operational streamlining without impacting service availability is overly optimistic. Therefore, productivity-focused models should be cautiously supported only if tied to legally binding efficiency metrics and structural digitalization, ensuring that cost-control targets do not compromise essential frontline care.",
     "publishedAt": "Tue, 24 Nov 2026 22:38:07 +0200",
     "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258629",
-    "sourceUrl": "https://yle.fi/a/74-20258629?origin=rss",
-    "title": "Centre Party would take the least new debt, Greens the most – we compared the opposition's shadow budgets",
-    "originalSummary": "Oppositiopuolueet peruisivat varjobudjeteissaan hallituksen tekemiä leikkauksia sote-palveluihin, järjestöjen rahoitukseen ja sosiaaliturvaan.",
-    "analysis": "Finnish opposition parties have presented their alternative shadow budgets for the upcoming year, revealing stark contrasts in borrowing, taxation, and spending priorities. While the Centre Party proposes the smallest increase in debt, parties like the Greens and Left Alliance emphasize targeted environmental taxes and welfare restorations. Structurally, these shadow budgets highlight fundamental disagreements over fiscal consolidation, with some prioritizing immediate deficit reduction while others focus on reversing government cuts to social security and public services. From a policy perspective, achieving fiscal sustainability requires a delicate balance between revenue generation and spending restraint; broad-based tax reforms combined with disciplined expenditure control offer the most efficient path forward, making selective adoption of targeted savings and growth-oriented tax adjustments the most prudent approach.",
-    "publishedAt": "Tue, 24 Nov 2026 19:17:18 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20256542",
-    "sourceUrl": "https://yle.fi/a/74-20256542?origin=rss",
-    "title": "SDP's Alternative Budget Proposes Cuts to Private Kela Reimbursements and Corporate Subsidies",
-    "originalSummary": "SDP:n vaihtoehto hallituksen budjetille painottaa julkisia palveluja ja pienituloisten tukia. Menolisäykset katettaisiin veronkiristyksillä ja leikkauksilla.",
-    "analysis": "The SDP's alternative budget for Finland outlines targeted tax increases for high earners and unlisted company dividends, alongside spending reallocations such as reducing private healthcare Kela reimbursements and corporate subsidies to decrease overall borrowing. While shifting the tax burden and curbing inefficient subsidies can improve fiscal fairness, restricting home care allowances and certain business supports risks creating market distortions and straining specific sectors. The proposal should be supported in its pursuit of fiscal consolidation and stronger public healthcare guarantees, provided that the tax adjustments on enterprises do not unduly hamper private sector competitiveness and employment growth.",
-    "publishedAt": "Tue, 24 Nov 2026 12:38:37 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258619",
-    "sourceUrl": "https://yle.fi/a/74-20258619?origin=rss",
-    "title": "Defense Committee Chair Heikki Autto: Ukraine strikes with surgical precision, maritime traffic safe for Finns",
-    "originalSummary": "Venäläinen rahtialus Sparta II sai lauantaiaamuna osumia olettavasti ukrainalaisista drooneista ja syttyi tuleen Suomenlahdella.",
-    "analysis": "Parliament's Defense Committee reviewed the recent incident in the Gulf of Finland where a Russian cargo ship on the EU sanctions list drifted into Finnish territorial waters following likely Ukrainian drone strikes. Officials prioritized environmental and maritime safety over seizing the vessel. This pragmatic crisis management correctly balanced immediate public safety over punitive enforcement in an unprecedented scenario. Maritime safety protocols should continue prioritizing operational security while maintaining strict surveillance to prevent regional spillovers of the conflict.",
-    "publishedAt": "Tue, 24 Nov 2026 11:49:07 +0200",
-    "category": "Foreign Policy and Security",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
