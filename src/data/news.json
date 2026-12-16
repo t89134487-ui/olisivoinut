@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262589",
+    "sourceUrl": "https://yle.fi/a/74-20262589?origin=rss",
+    "title": "Minister of Education Adlercreutz: S2 Teaching Should Be a Temporary Transition Phase",
+    "originalSummary": "Oppilaat jumiutuvat opiskelemaan suomea toisena kielenä, eikä se ole tarkoituksenmukaista.",
+    "analysis": "According to Minister of Education Anders Adlercreutz, Finnish as a second language (S2) instruction should serve as a temporary transitional phase rather than a permanent curriculum throughout basic education, prompting new national assessment tools to facilitate movement into standard Finnish classes. Standardizing these evaluations is a necessary and efficient step to prevent educational segregation and ensure students develop the full academic language proficiency required for higher education and the workforce. This policy shift should be supported and reinforced with binding national transition criteria, ensuring that local school autonomy does not lead to students being automatically or indefinitely tracked into lower language brackets.",
+    "publishedAt": "Tue, 15 Dec 2026 21:18:11 +0200",
+    "category": "Education Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262382",
     "sourceUrl": "https://yle.fi/a/74-20262382?origin=rss",
     "title": "Parliament Votes on Amending the Constitution",
@@ -534,17 +545,6 @@
     "originalSummary": "Vasemmistoliiton vaihtoehtobudjetissa lisätuloja kerättäisiin muun muassa suurituloisten verotusta kiristämällä ja perumalla yhteisöveron kevennys.",
     "analysis": "The Left Alliance presented its alternative budget, proposing to reverse current social security cuts, fund welfare services, and introduce new levies such as a millionaire tax and a data center tax while reducing state borrowing compared to the government's plan. While targeted investments in social security and public health can temporarily alleviate poverty and support vulnerable populations, relying heavily on wealth taxes and reversing structural savings may disincentivize investment and complicate long-term fiscal consolidation. The proposed revenue-raising measures and increased public spending should be approached with caution to avoid undermining broader economic growth and employment recovery.",
     "publishedAt": "Mon, 23 Nov 2026 13:00:39 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257604",
-    "sourceUrl": "https://yle.fi/a/74-20257604?origin=rss",
-    "title": "KKV: Race against debtors ongoing among quick-loan companies – ”They have woken up to the situation”",
-    "originalSummary": "Suomalaisille on myönnetty jopa satoja tuhansia kulutusluottoja, joihin liittyy juridisia ongelmia.",
-    "analysis": "Thousands of legal disputes are currently overwhelming Finnish courts as consumers demand the moderation of unfair consumer credit terms and the return of illegal loan costs. Regulatory oversight has evidently failed to prevent widespread predatory lending practices, necessitating a firmer enforcement framework. To protect vulnerable borrowers and uphold market integrity, the state must strengthen supervisory mechanisms and ensure swift legal recourse against unlawful lending.",
-    "publishedAt": "Mon, 23 Nov 2026 12:03:14 +0200",
     "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
