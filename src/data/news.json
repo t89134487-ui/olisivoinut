@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263005",
+    "sourceUrl": "https://yle.fi/a/74-20263005?origin=rss",
+    "title": "New coastal artillery system for the Navy from an Israeli company despite Orpo's opinion",
+    "originalSummary": "Pääministeri Orpo on sanonut, että ei mielellään ostaisi aseita Israelista.",
+    "analysis": "According to Yle and the Finnish Ministry of Defence, Finland is procuring the mobile ATMOS coastal artillery system from the Israeli firm Elbit Systems Land to replace outdated 130mm cannons, while also making follow-up purchases and studying potential domestic production. Defence Minister Antti Häkkänen stated that ATMOS was the only option meeting Finland's military performance requirements, noting a lack of suitable European alternatives. In contrast, Left Alliance chair Minja Koskela criticized the decision on moral grounds—pointing to Prime Minister Petteri Orpo's earlier reluctance regarding arms deals with Israel—and raised concerns about Finland's security of supply. This procurement highlights the ongoing policy tension between fulfilling immediate defense capability requirements and addressing ethical considerations and supply chain vulnerabilities, underscoring the relevance of transparent evaluation criteria and the planned assessment of domestic manufacturing.",
+    "publishedAt": "Thu, 17 Dec 2026 15:55:32 +0200",
+    "category": "Defense Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20262821",
     "sourceUrl": "https://yle.fi/a/74-20262821?origin=rss",
     "title": "Purra is increasingly clearly entrepreneurs' favorite for the next prime minister",
@@ -537,16 +548,5 @@
     "category": "Environment",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258636",
-    "sourceUrl": "https://yle.fi/a/74-20258636?origin=rss",
-    "title": "Prime Minister Petteri Orpo Ahead of EU Summit: EU Budget Framework Should Not Be Negotiated Under the Guise of Ukraine Support",
-    "originalSummary": "Orpon mukaan Euroopan tulee vahvistaa omaa puolustustaan ja olla varautunut kaikkeen niin kauan kuin Venäjä jatkaa hyökkäystään.",
-    "analysis": "According to Yle, Finnish Prime Minister Petteri Orpo has urged EU leaders to swiftly approve a €45 billion loan package for Ukraine while insisting that negotiations on the EU's long-term financial framework remain separate. Orpo supported further reductions to the overall EU budget ceiling, while voicing concern that proposed spending reductions disproportionately target defense capabilities. Decoupling urgent macro-financial aid for Ukraine from protracted multi-year budget negotiations is essential for ensuring timely, predictable funding. Balancing fiscal discipline with regional security needs requires member states to prevent defense allocations from being unduly curtailed during broader spending negotiations.",
-    "publishedAt": "Wed, 25 Nov 2026 19:34:13 +0200",
-    "category": "EU Affairs",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
   }
 ]
