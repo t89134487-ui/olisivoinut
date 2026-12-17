@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262811",
+    "sourceUrl": "https://yle.fi/a/74-20262811?origin=rss",
+    "title": "Analysis: EU Leaders and Modi Praise Trade Agreement, but Researcher Dismisses It as a \"Show\"",
+    "originalSummary": "Intialla on tiivis suhde Venäjään, mutta siitä huolimatta EU haluaa lähentyä maailman väkirikkaimman maan kanssa, kirjoittaa EU-kirjeenvaihtaja Elli Hiilamo.",
+    "analysis": "According to Yle, the European Union and India have finalized a major free trade agreement, with Finnish Prime Minister Petteri Orpo endorsing the engagement while suggesting India could help broker peace in Ukraine, despite criticism from researcher Matias Castrén that the pact overlooks democratic backsliding and India's ongoing ties with Moscow. From an economic and strategic perspective, expanding commercial relations with India is a necessary move for the EU to diversify its supply chains away from China and tap into high-growth markets. However, policymakers should improve the agreement by pairing commercial liberalization with enforceable commitments on international law and supply-chain integrity, ensuring economic cooperation does not dilute European foreign policy objectives.",
+    "publishedAt": "Thu, 17 Dec 2026 02:16:05 +0200",
+    "category": "Trade Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262797",
     "sourceUrl": "https://yle.fi/a/74-20262797?origin=rss",
     "title": "Wolf Dispute Heats Up Again: Sari Essayah Strongly Denies Concealing EU Letter",
@@ -535,17 +546,6 @@
     "analysis": "Finland decided to let a damaged, potentially arms-carrying Russian cargo ship, the Sparta II, return to Russia rather than intercept it within its territorial waters. Authorities prioritized environmental safety and the protection of rescue personnel over seizing the sanctions-hit vessel, avoiding a risky escalation with Moscow. This pragmatic decision successfully mitigated immediate domestic security and environmental hazards in the archipelago. Finland acted prudently by avoiding a geopolitical escalation, as managing the legal and physical risks of impounding a volatile war-linked vessel would have heavily outweighed the strategic benefits of seizure.",
     "publishedAt": "Wed, 25 Nov 2026 06:37:03 +0200",
     "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258789",
-    "sourceUrl": "https://yle.fi/a/74-20258789?origin=rss",
-    "title": "Aki Lindén Promises Healthcare Savings Through Productivity, While Wille Rydman Dismisses the Model as a Bluff",
-    "originalSummary": "SDP:n ja perussuomalaisten tavoite on nipistää yli miljardi euroa pois sote-menoista tulevalla vaalikaudella.",
-    "analysis": "The opposition SDP presented an alternative budget aiming to curb future healthcare expenditure growth through productivity enhancements rather than service cuts, sparking a debate with Social Affairs and Health Minister Wille Rydman, who dismissed the approach as politically motivated. While efficiency-driven reforms are theoretically preferable to arbitrary service reductions in healthcare, achieving over a billion euros in savings purely through administrative and operational streamlining without impacting service availability is overly optimistic. Therefore, productivity-focused models should be cautiously supported only if tied to legally binding efficiency metrics and structural digitalization, ensuring that cost-control targets do not compromise essential frontline care.",
-    "publishedAt": "Tue, 24 Nov 2026 22:38:07 +0200",
-    "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
