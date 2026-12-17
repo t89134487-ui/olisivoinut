@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263025",
+    "sourceUrl": "https://yle.fi/a/74-20263025?origin=rss",
+    "title": "Police Director: Activity of extremist movements has grown in Finland",
+    "originalSummary": "Avoimen rasistinen ja fasistinen Sinimusta liike houkuttelee riveihinsä myös alaikäisiä. Poliisijohtaja ja asiantuntijat keskustelivat aiheesta A-Talkissa.",
+    "analysis": "National Police Board reports a significant increase in extremist activities across Finland, notably the spread of the far-right Active Club network and growing youth participation in the banned Sinimusta liike marches. While experts suggest this reflects lowered social thresholds rather than surging ideological support, the involvement of minors has triggered official scrutiny, including initiatives to ban the movement from the party registry.\n\nAddressing this trend is crucial for public safety and the rule of law. Utilizing legal mechanisms to restrict organizations that promote fascism and racism is a necessary preventive measure against radicalization. State authorities should firmly enforce existing legislation regarding public incitement and extremist recruitment to protect vulnerable youth from political extremism.",
+    "publishedAt": "Thu, 17 Dec 2026 20:40:39 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20263005",
     "sourceUrl": "https://yle.fi/a/74-20263005?origin=rss",
     "title": "New coastal artillery system for the Navy from an Israeli company despite Orpo's opinion",
@@ -535,17 +546,6 @@
     "analysis": "The National Audit Office of Finland has criticized the National Bureau of Investigation for inefficiency in economic crime investigations, noting that substantial resources are diverted to other policing tasks despite significant annual financial damages. This reveals a critical misalignment between allocated anti-crime resources and actual output in high-value financial investigations. To address this, the bureau must be held strictly accountable for resource allocation through tighter performance metrics and dedicated funding safeguards, ensuring that complex economic crimes receive the specialized focus necessary to protect state finances and market integrity.",
     "publishedAt": "Thu, 26 Nov 2026 06:57:57 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258811",
-    "sourceUrl": "https://yle.fi/a/74-20258811?origin=rss",
-    "title": "Parikkala Changed Its Stance: Will Not Ban the Construction of Large Battery Energy Storage Systems",
-    "originalSummary": "Kunnan tekninen toimi esitti yli kahden megawatin kokoisten akkuenergiavarastojen rakentamisen kieltämistä viideksi vuodeksi.",
-    "analysis": "The Parikkala municipal board unanimously rejected a proposed five-year ban on constructing large battery energy storage systems, concluding that the restriction was unnecessary and based on misconceptions about local grid capacity. While municipal officials argued the ban was needed to buy time for comprehensive energy planning amid rapid technological development, local politicians rightly prioritized economic growth and market access. Halting renewable energy infrastructure based on speculative grid bottlenecks harms local investments. Municipalities should avoid restrictive moratoria and instead facilitate green transition projects by aligning spatial planning with the fast-paced demands of modern energy storage.",
-    "publishedAt": "Thu, 26 Nov 2026 06:56:33 +0200",
-    "category": "Environment",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
