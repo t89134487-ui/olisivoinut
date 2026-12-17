@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262821",
+    "sourceUrl": "https://yle.fi/a/74-20262821?origin=rss",
+    "title": "Purra is increasingly clearly entrepreneurs' favorite for the next prime minister",
+    "originalSummary": "",
+    "analysis": "A recent survey by Suomen Yrittäjät reveals that Finance Minister and Finns Party leader Riikka Purra has significantly widened her lead over Prime Minister Petteri Orpo as entrepreneurs' preferred choice for the next prime minister, while the National Coalition Party's lead over the Finns Party in party preference among business owners has narrowed to three percentage points. This shift highlights growing business sector alignment with the Finns Party's fiscal and economic positions, driven by a desire for stringent public spending cuts and market-oriented reforms. The political capital gained among entrepreneurs should be leveraged to accelerate structural labor market reforms and expenditure cuts necessary for long-term fiscal consolidation, ensuring that business confidence translates into concrete legislative action.",
+    "publishedAt": "Thu, 17 Dec 2026 06:38:53 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20260632",
+    "sourceUrl": "https://yle.fi/a/74-20260632?origin=rss",
+    "title": "163 Operators Have Already Applied for Alcohol Home Delivery Permits – Wolt Has Guidelines for Drivers in Threatening Situations",
+    "originalSummary": "Kuljetuspalvelut eivät odota tammikuussa käynnistyvistä alkoholin kotiinkuljetuksista kultakaivosta, koska palvelu maksaa.",
+    "analysis": "According to Yle, Finnish authorities are rolling out newly legislated rules permitting licensed businesses to deliver alcoholic beverages directly to consumers' homes starting in January, subject to strict delivery passport requirements. This reform sensibly modernizes commercial distribution to match broader e-commerce trends while retaining baseline safeguards against deliveries to minors or intoxicated patrons. The policy should be supported as a balanced liberalization that increases consumer convenience and business flexibility, though oversight bodies must remain vigilant in reviewing courier safety protocols if customer confrontations emerge.",
+    "publishedAt": "Thu, 17 Dec 2026 05:30:35 +0200",
+    "category": "Regulatory Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262811",
     "sourceUrl": "https://yle.fi/a/74-20262811?origin=rss",
     "title": "Analysis: EU Leaders and Modi Praise Trade Agreement, but Researcher Dismisses It as a \"Show\"",
@@ -526,27 +548,5 @@
     "category": "EU Affairs",
     "isFromSummary": false,
     "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258932",
-    "sourceUrl": "https://yle.fi/a/74-20258932?origin=rss",
-    "title": "National Coalition Party MP Laiho Submits Written Question on Home Birth Safety",
-    "originalSummary": "Kotisynnytyksistä on viime aikoina keskusteltu.",
-    "analysis": "National Coalition Party MP Mia Laiho has submitted a written parliamentary question addressing the rising popularity of home births and the associated safety risks highlighted by recent investigative journalism. The inquiry questions whether the government plans to enhance birth safety and strengthen oversight of entities promoting unassisted or high-risk home births. Ensuring maternal and neonatal safety requires robust regulatory oversight of medical information and care practices, making increased accountability a necessary step to protect public health. The proposal to tighten supervision should be supported to prevent the spread of medically unfounded advice and safeguard vulnerable patients.",
-    "publishedAt": "Wed, 25 Nov 2026 14:30:25 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258762",
-    "sourceUrl": "https://yle.fi/a/74-20258762?origin=rss",
-    "title": "Analysis: \"Dangerous cargo\" was a good reason for Finland to let the Russian arms ship go",
-    "originalSummary": "Venäjän lipun alla kulkevat alukset eivät ole turvassa Ukrainan iskuilta Itämerellä, Välimerellä tai Mustallamerellä.",
-    "analysis": "Finland decided to let a damaged, potentially arms-carrying Russian cargo ship, the Sparta II, return to Russia rather than intercept it within its territorial waters. Authorities prioritized environmental safety and the protection of rescue personnel over seizing the sanctions-hit vessel, avoiding a risky escalation with Moscow. This pragmatic decision successfully mitigated immediate domestic security and environmental hazards in the archipelago. Finland acted prudently by avoiding a geopolitical escalation, as managing the legal and physical risks of impounding a volatile war-linked vessel would have heavily outweighed the strategic benefits of seizure.",
-    "publishedAt": "Wed, 25 Nov 2026 06:37:03 +0200",
-    "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
