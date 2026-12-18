@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263257",
+    "sourceUrl": "https://yle.fi/a/74-20263257?origin=rss",
+    "title": "Ministry of Economic Affairs and Employment granted 48 million to new energy technology projects",
+    "originalSummary": "Työ- ja elinkeinoministeriö tukee uusiutuvaa liikennepolttoainetta tuottavaa biokaasulaitosta sekä viittä energiavarastoa.",
+    "analysis": "According to Yle and a press release from Finland's Ministry of Economic Affairs and Employment, the ministry has allocated 48 million euros in subsidies to six new energy technology projects selected from 21 applications. The funding targets initiatives with investment costs exceeding five million euros that involve higher-than-usual costs and risks and utilize technologies not previously widely adopted in Finland, including 28 million euros for a liquefied biomethane plant in Kannus and nearly 20 million euros for energy storage projects such as seasonal heat storage at Helsinki-Vantaa Airport. Supporters of such public grants argue that state backing is useful for reducing financial barriers to emerging technologies, helping replace fossil fuels and strengthen energy storage capacity where high upfront risks might otherwise deter private investment. On the other hand, cautious perspectives highlight the fiscal risks of subsidizing high-cost, unestablished technologies and note the potential for market distortion when public funds are awarded to a select group of firms. Ultimately, assessing the efficiency of this policy depends on whether the supported projects successfully demonstrate commercial viability and fossil-fuel replacement in Finland without creating long-term reliance on state subsidies.",
+    "publishedAt": "Fri, 18 Dec 2026 17:09:54 +0200",
+    "category": "Energy and Economics",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262241",
+    "sourceUrl": "https://yle.fi/a/74-20262241?origin=rss",
+    "title": "Emergency Response Centre was supposed to offer permanent posts to all students – at the end of training, it emerged that no one will get a job",
+    "originalSummary": "Pelastusopisto pelkää, että koulutetut ammattilaiset hakeutuvat muille aloille.",
+    "analysis": "According to Yle, 21 graduating emergency response operators from Finland's state-run Emergency Services Academy (Pelastusopisto) were informed that none will receive permanent positions upon graduation. Emergency Response Centre Agency Director General Taito Vainio attributes the hiring freeze to the government productivity program and lower-than-expected staff turnover, while noting that approximately thirty retirements over the next three years and potential summer substitute roles may reopen opportunities. Conversely, Pelastusopisto Rector Mervi Paakkinen describes relying on graduates as an unpaid reserve as unrealistic and argues that training people into unemployment calls for reconsidering intake quotas, while students Emilia Pulkkinen and Daniel Waller point to the financial risks of leaving previous jobs or relying on fixed-term contracts. From a policy perspective, the case highlights a coordination gap between state fiscal caps and public-sector workforce planning, underscoring the need to align Ministry of the Interior training volumes with realistic agency hiring capacity while weighing future retirement needs against the efficient use of public education funds.",
+    "publishedAt": "Fri, 18 Dec 2026 15:48:13 +0200",
+    "category": "Public Administration",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20263079",
     "sourceUrl": "https://yle.fi/a/74-20263079?origin=rss",
     "title": "Finland's economy will grow faster in the coming years – debt ratio threatens to exceed 100 percent",
@@ -526,27 +548,5 @@
     "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259209",
-    "sourceUrl": "https://yle.fi/a/74-20259209?origin=rss",
-    "title": "Pablo Hernández de Cos set to become President of the European Central Bank",
-    "originalSummary": "",
-    "analysis": "According to Yle, citing the Financial Times and an interviewed official source, Spanish economist Pablo Hernández de Cos is emerging as the likely successor to Christine Lagarde as President of the European Central Bank after the Dutch government decided to withdraw support for rival candidate Klaas Knot. Dutch Prime Minister Rob Jetten has reportedly expressed backing for Hernández de Cos, and Eurogroup President Kyriakos Pierrakakis has estimated that the final decision will be clear by the turn of the year, pending formal approval from Eurozone representatives and confirmation by the bloc's leaders. Because the European Central Bank governs monetary policy across the entire Eurozone, including Finland, this appointment process carries direct economic significance for member states. Requiring formal approval from Eurozone representatives and leaders is designed to provide broad consensus and institutional legitimacy, while establishing a timeline by the end of the year seeks to limit uncertainty for financial markets. At the same time, evaluating the merits of any nominee through the formal EU decision-making process balances national diplomatic considerations against the overarching policy mandate of maintaining price stability and economic coordination across diverse member economies.",
-    "publishedAt": "Thu, 26 Nov 2026 15:53:30 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20248010",
-    "sourceUrl": "https://yle.fi/a/74-20248010?origin=rss",
-    "title": "Yle followed Finnish border guards on a sea route used by increasing numbers of people coming to Europe",
-    "originalSummary": "Yle seurasi suomalaisten rajavartijoiden työpäivää Euroopan eteläreunalla. Operaation tavoitteena on estää siirtolaisia tulemasta meren yli luvattomasti.",
-    "analysis": "The article details Finnish border guards operating under Frontex in the Mediterranean to secure EU external borders and curb illegal migration, reflecting broader EU efforts like increased surveillance and the new migration pact. While strengthening border enforcement is necessary to manage migration flows and uphold rule of law, achieving a total blockade of vast maritime borders is practically impossible due to geographical limits. The EU should maintain robust border surveillance and cooperation with transit countries, but this must be strictly paired with legal migration pathways and rigorous adherence to human rights obligations to ensure efficiency without compromising humanitarian principles.",
-    "publishedAt": "Thu, 26 Nov 2026 07:08:51 +0200",
-    "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
