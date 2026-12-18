@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263072",
+    "sourceUrl": "https://yle.fi/a/74-20263072?origin=rss",
+    "title": "Kaskinen's difficult autumn has not ended yet – handling of harassment allegations against the city manager continues next year",
+    "originalSummary": "Elokuussa alkanut häirintäasian käsittely on yhä kesken. Luottamushenkilöjohdossa syksy on aiheuttanut monenlaista epäluottamusta.",
+    "analysis": "According to Yle, the Kaskinen city board voted 4–3 to commission a new external investigation into workplace harassment allegations against city manager Markku Lumio, which Lumio denies. The decision follows a November inspection report by the Finnish Supervisory Authority (LVV) concluding that Lumio's conduct posed a health risk to two employees and that the city's earlier inquiries were insufficient. The matter has divided local politicians amid a projected one-million-euro municipal deficit. Vice chair Juhani Holm (SDP) argues that Kaskinen suffers from a lack of leadership, criticizing the reliance on informal evening sessions and alleging shortcomings in transparency and conflict-of-interest compliance. Conversely, board chair Jan-Anders Lundenius (RKP) rejects the criticism, maintaining that procedures were followed properly, inspection reports were obtainable from LVV, and Lumio did not attend meetings concerning him; Lumio likewise states that the city operates in accordance with the Local Government Act and administrative rules.\n\nFrom a municipal governance perspective, utilizing an independent external investigator is a standard mechanism to address the procedural deficiencies identified by a supervisory authority and to ensure statutory compliance in occupational safety and local administration. Regardless of differing political views on how past sessions were conducted, prioritizing formal board procedures, transparent documentation, and strict adherence to conflict-of-interest rules provides an institutional framework for resolving the workplace dispute while enabling the council and board to focus on Kaskinen's financial challenges.",
+    "publishedAt": "Fri, 18 Dec 2026 18:45:09 +0200",
+    "category": "Local Governance",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20263257",
     "sourceUrl": "https://yle.fi/a/74-20263257?origin=rss",
     "title": "Ministry of Economic Affairs and Employment granted 48 million to new energy technology projects",
@@ -535,17 +546,6 @@
     "analysis": "According to Yle, Finland's National Coalition Party, including Minister Sari Multala, has criticized the Social Democratic Party's (SDP) alternative budget based on Parliamentary Information Service calculations showing it would increase the number of low-income earners by nearly 17,600 compared to the current baseline and nearly 740 compared to the government's proposal. In response, SDP MP Joona Räsänen stated that no low-income earner's disposable income drops under the plan, attributing the figure to proportionally larger income gains for middle-income earners. Economic Policy Council Chair Niku Määttänen called Räsänen's explanation credible, noting that the calculation tracks relative low income—defined as below 60 percent of median income—meaning higher middle incomes raise the threshold without lowering anyone's actual earnings.\n\nFrom a policy perspective, this dispute highlights the distinction between relative income inequality and absolute purchasing power. While the proposal avoids direct cuts to low-income households' disposable funds, its emphasis on middle-income gains statistically widens the relative gap at the bottom of the income distribution, making any assessment of the budget dependent on which of these distributional priorities policymakers weigh more heavily.",
     "publishedAt": "Thu, 26 Nov 2026 17:05:45 +0200",
     "category": "Economics and Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259021",
-    "sourceUrl": "https://yle.fi/a/74-20259021?origin=rss",
-    "title": "Analysis: Only two people applied to lead the ECB – behind the scenes, a game is played where Finland has long had no place",
-    "originalSummary": "Espanja on voittamassa EKP:n johtopaikan. Nimitysruletti kertoo, kuka EU:ssa käyttää valtaa, Eurooppa-kirjeenvaihtaja Anna Karismo kirjoittaa.",
-    "analysis": "According to an analysis by Yle, only two candidates applied to lead the European Central Bank (ECB), with Spain's Pablo Hernández de Cos expected to succeed Christine Lagarde, because four of the six Executive Board seats are informally reserved for Germany, France, Italy, and Spain. Yle notes that although EU treaties contain no such quotas and board members are required to represent the entire eurozone, national backgrounds still influence views on tight versus loose monetary policy. Since the eurozone has nearly doubled in size while the board has remained at six seats, smaller countries like Finland—which last held a seat in 2003 and recently saw Bank of Finland Governor Olli Rehn lose a vice-presidential vote to Croatia's Boris Vujčić—must compete for just two remaining positions. Evaluating this appointment model involves weighing competing institutional considerations: informal power-sharing among the largest economies can preserve predictability and reflect the concerns of major markets, whereas relying on unwritten quotas limits geographic diversity and narrows the pool of candidates from smaller member states.",
-    "publishedAt": "Thu, 26 Nov 2026 16:10:59 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
   }
