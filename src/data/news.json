@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263079",
+    "sourceUrl": "https://yle.fi/a/74-20263079?origin=rss",
+    "title": "Finland's economy will grow faster in the coming years – debt ratio threatens to exceed 100 percent",
+    "originalSummary": "Datakeskushankkeet, energiainvestoinnit ja puolustusteollisuuden laajentuminen vauhdittavat talouden kasvua, ennustaa Suomen Pankki.",
+    "analysis": "According to the Bank of Finland, Finland's economy is projected to grow faster in the coming years due to exports and investments in artificial intelligence and defense, while inflation slows below two percent. However, the central bank reports that public finances will remain deeply in deficit due to defense and interest costs, an aging population, and tax cuts, pushing the public debt ratio above 100 percent by the 2030s without new measures. Separately, Bank of Finland Governor Olli Rehn noted that the European Central Bank Governing Council raised key interest rates to prevent high energy prices from spreading to broader prices and wages.\n\nFrom a policy perspective, the Bank of Finland's assessment underscores the trade-off between debt sustainability and domestic demand. Continuing fiscal consolidation, as recommended by the central bank, addresses rising debt and interest burdens, while the Bank of Finland also observes that uncertainty over fiscal adjustment and high unemployment currently keep household consumption cautious. Policy decisions on the pace of consolidation alongside tax and defense choices therefore involve balancing long-term fiscal stability against near-term economic recovery.",
+    "publishedAt": "Fri, 18 Dec 2026 11:01:21 +0200",
+    "category": "Economics",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20263025",
     "sourceUrl": "https://yle.fi/a/74-20263025?origin=rss",
     "title": "Police Director: Activity of extremist movements has grown in Finland",
@@ -535,17 +546,6 @@
     "analysis": "The article details Finnish border guards operating under Frontex in the Mediterranean to secure EU external borders and curb illegal migration, reflecting broader EU efforts like increased surveillance and the new migration pact. While strengthening border enforcement is necessary to manage migration flows and uphold rule of law, achieving a total blockade of vast maritime borders is practically impossible due to geographical limits. The EU should maintain robust border surveillance and cooperation with transit countries, but this must be strictly paired with legal migration pathways and rigorous adherence to human rights obligations to ensure efficiency without compromising humanitarian principles.",
     "publishedAt": "Thu, 26 Nov 2026 07:08:51 +0200",
     "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259025",
-    "sourceUrl": "https://yle.fi/a/74-20259025?origin=rss",
-    "title": "Criticism from Authority to the NBI: Economic Crime Investigation is Inefficient",
-    "originalSummary": "",
-    "analysis": "The National Audit Office of Finland has criticized the National Bureau of Investigation for inefficiency in economic crime investigations, noting that substantial resources are diverted to other policing tasks despite significant annual financial damages. This reveals a critical misalignment between allocated anti-crime resources and actual output in high-value financial investigations. To address this, the bureau must be held strictly accountable for resource allocation through tighter performance metrics and dedicated funding safeguards, ensuring that complex economic crimes receive the specialized focus necessary to protect state finances and market integrity.",
-    "publishedAt": "Thu, 26 Nov 2026 06:57:57 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
