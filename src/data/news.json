@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20259748",
+    "sourceUrl": "https://yle.fi/a/74-20259748?origin=rss",
+    "title": "How Did Google Find Its Way to Vaala? Jouni Salonen: I Introduced the Googlers, Incognito",
+    "originalSummary": "Datakeskukset mullistivat markkinat: miljonääriksi voi tulla vain parin hehtaarin tontilla – moni on myynyt maansa turhan halvalla, sanoo asiantuntija.",
+    "analysis": "According to Yle, the municipality of Vaala acquired state land from Metsähallitus and resold it at cost to Google's subsidiary to attract a massive data center project, facilitated by Business Finland. Local leaders framed this land-use and zoning decision as a vital opportunity to revitalize the small rural municipality by leveraging its upgraded power grid hub. Facilitating industrial investment provides clear economic utility for declining rural areas, but acting as a zero-margin intermediary risks undervaluing public assets when dealing with highly capitalized global corporations. Local authorities should improve their commercial pricing strategies and demand greater value capture from zoned industrial land, ensuring that public infrastructure and land sales yield tangible, long-term financial returns rather than disproportionately subsidizing tech giants.",
+    "publishedAt": "Sat, 19 Dec 2026 05:30:35 +0200",
+    "category": "Economic Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20263072",
     "sourceUrl": "https://yle.fi/a/74-20263072?origin=rss",
     "title": "Kaskinen's difficult autumn has not ended yet – handling of harassment allegations against the city manager continues next year",
@@ -535,17 +546,6 @@
     "analysis": "According to Yle, a municipal initiative in Sipoo seeks to examine whether areas annexed by Helsinki nearly two decades ago could be returned, even as Helsinki advances a revised local master plan for 40,000 residents and a light rail line in Östersundom. Sipoo municipal manager Mikael Grannas describes the 2007 annexation—approved by Matti Vanhanen's government and backed by Jan Vapaavuori—as a lingering trauma that eroded local trust and transferred a newly built school to Helsinki. Meanwhile, MP Harry Harkimo states to Yle that while he initially opposed the annexation, the subsequent collapse of Helsinki's earlier zoning plan in the Supreme Administrative Court in 2021 and an economic downturn stalled his neighboring Sipoonranta development.\n\nFrom a policy perspective, the nearly twenty-year stagnation of Östersundom illustrates the practical risks of top-down municipal boundary changes that lack local consensus and encounter prolonged legal hurdles. Helsinki's revised, scaled-down master plan aims to address regional housing and transit needs more realistically than its rejected 100,000-resident predecessor, whereas local residents interviewed by Yle emphasize preserving rural tranquility. Evaluating both Helsinki's updated zoning plan and Sipoo's initiative to reclaim the land requires weighing regional infrastructure efficiency and legal feasibility against municipal autonomy and the restoration of local trust.",
     "publishedAt": "Thu, 26 Nov 2026 19:03:40 +0200",
     "category": "Urban Planning and Regional Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259106",
-    "sourceUrl": "https://yle.fi/a/74-20259106?origin=rss",
-    "title": "National Coalition Party accuses SDP's alternative budget of increasing the number of low-income earners – we checked if the claim is true",
-    "originalSummary": "SDP kansanedustaja Joona Räsänen sanoo, että  pienituloisen käteen jäävät tulot eivät laskisi puolueen esityksessä.",
-    "analysis": "According to Yle, Finland's National Coalition Party, including Minister Sari Multala, has criticized the Social Democratic Party's (SDP) alternative budget based on Parliamentary Information Service calculations showing it would increase the number of low-income earners by nearly 17,600 compared to the current baseline and nearly 740 compared to the government's proposal. In response, SDP MP Joona Räsänen stated that no low-income earner's disposable income drops under the plan, attributing the figure to proportionally larger income gains for middle-income earners. Economic Policy Council Chair Niku Määttänen called Räsänen's explanation credible, noting that the calculation tracks relative low income—defined as below 60 percent of median income—meaning higher middle incomes raise the threshold without lowering anyone's actual earnings.\n\nFrom a policy perspective, this dispute highlights the distinction between relative income inequality and absolute purchasing power. While the proposal avoids direct cuts to low-income households' disposable funds, its emphasis on middle-income gains statistically widens the relative gap at the bottom of the income distribution, making any assessment of the budget dependent on which of these distributional priorities policymakers weigh more heavily.",
-    "publishedAt": "Thu, 26 Nov 2026 17:05:45 +0200",
-    "category": "Economics and Social Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
   }
