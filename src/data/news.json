@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262506",
+    "sourceUrl": "https://yle.fi/a/74-20262506?origin=rss",
+    "title": "Mayor of Helsinki: Teachers and schools should be able to decide whether a child studies Finnish as a native language or not",
+    "originalSummary": "Pormestari Daniel Sazonovin mielestä S2-keskustelussa tulisi katsoa tarkemmin myös varhaiskasvatuksen merkitystä kielitaidolle.",
+    "analysis": "Helsinki Mayor Daniel Sazonov proposes granting teachers and schools the authority to determine whether a student follows the native Finnish (S1) or second-language (S2) curriculum, shifting the decision power away from guardians. The current system risks locking immigrant children into perpetual S2 tracks, inadvertently lowering academic expectations and hindering broader integration into higher education. Empowering educational professionals to assess actual linguistic proficiency is a necessary reform that improves learning outcomes and prevents systemic underachievement.",
+    "publishedAt": "Sat, 19 Dec 2026 10:00:35 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262704",
+    "sourceUrl": "https://yle.fi/a/74-20262704?origin=rss",
+    "title": "Unemployment Concentrates in Large Suburbs Across Finland – In Helsinki's Kontula, Education and Encouragement Are Believed to Be Effective",
+    "originalSummary": "Tietyt tekijät yhdistävät korkean työttömyyden alueita: sijainti kaukana kaupungin keskustasta sekä asukkaiden pienet tulot ja vähäinen koulutus.",
+    "analysis": "The article highlights the concentration of structural unemployment in large suburban areas of major Finnish cities, driven by low education levels and a lack of work history, particularly among foreign-language residents. Think tank EVA proposes neighborhood-specific employment services, targeted training, work capacity assessments, and a pension-tax-funded future fund to subsidize employer social security costs for young workers. Targeted neighborhood development and localized employment measures are efficient tools for tackling geographically concentrated structural unemployment. Such interventions directly address localized barriers to entry, making neighborhood-specific service management a justified and necessary policy approach. This proposal should be supported as it effectively targets the root causes of urban segregation and long-term joblessness.",
+    "publishedAt": "Sat, 19 Dec 2026 09:47:15 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20259748",
     "sourceUrl": "https://yle.fi/a/74-20259748?origin=rss",
     "title": "How Did Google Find Its Way to Vaala? Jouni Salonen: I Introduced the Googlers, Incognito",
@@ -526,27 +548,5 @@
     "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259265",
-    "sourceUrl": "https://yle.fi/a/74-20259265?origin=rss",
-    "title": "Finnish Centre for Pensions CEO would include pensioners in fiscal adjustment measures",
-    "originalSummary": "Mikko Kauton mukaan valtion ja kuntien talous hyötyisivät nopeiten ja parhaiten, jos eläkkeitä sopeutettaisiin verotuksen kautta.",
-    "analysis": "According to Finnish Centre for Pensions CEO Mikko Kautto and ETLA Chief Economist Jenni Pääkkönen, Finland's substantial fiscal adjustment needs and large public pension expenditures mean pensioners should be included in budget consolidation efforts, with Kautto noting that adjusting pensions through taxation would rapidly benefit state and municipal finances. Finns Party MP Miko Bergbom also argued against excluding any demographic, warning that sparing the pension system shifts the savings burden onto children, young people, and the working-age population. Conversely, Social Democratic Party MP Krista Kiuru noted that pensioners are already affected by existing government cuts and stated that her party rules out cutting pensions currently in payment as a matter of value choice. From a policy perspective, using taxation to include pensioners in fiscal adjustments addresses broad-based deficit reduction and intergenerational burden-sharing, while raising key distributional questions regarding the purchasing power and income security of retirees.",
-    "publishedAt": "Thu, 26 Nov 2026 22:41:14 +0200",
-    "category": "Economics and Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20249339",
-    "sourceUrl": "https://yle.fi/a/74-20249339?origin=rss",
-    "title": "20 years ago Hjallis Harkimo decided to build a fishing village next to Helsinki – soon everything went wrong",
-    "originalSummary": "Sipoonrannassa on seurattu Helsingin itäistä valloitusretkeä 20 vuotta. Vihdoin Helsinki rakentaa, mutta Sipoossa selvitetään, voisiko pakkoliitoksen purkaa.",
-    "analysis": "According to Yle, a municipal initiative in Sipoo seeks to examine whether areas annexed by Helsinki nearly two decades ago could be returned, even as Helsinki advances a revised local master plan for 40,000 residents and a light rail line in Östersundom. Sipoo municipal manager Mikael Grannas describes the 2007 annexation—approved by Matti Vanhanen's government and backed by Jan Vapaavuori—as a lingering trauma that eroded local trust and transferred a newly built school to Helsinki. Meanwhile, MP Harry Harkimo states to Yle that while he initially opposed the annexation, the subsequent collapse of Helsinki's earlier zoning plan in the Supreme Administrative Court in 2021 and an economic downturn stalled his neighboring Sipoonranta development.\n\nFrom a policy perspective, the nearly twenty-year stagnation of Östersundom illustrates the practical risks of top-down municipal boundary changes that lack local consensus and encounter prolonged legal hurdles. Helsinki's revised, scaled-down master plan aims to address regional housing and transit needs more realistically than its rejected 100,000-resident predecessor, whereas local residents interviewed by Yle emphasize preserving rural tranquility. Evaluating both Helsinki's updated zoning plan and Sipoo's initiative to reclaim the land requires weighing regional infrastructure efficiency and legal feasibility against municipal autonomy and the restoration of local trust.",
-    "publishedAt": "Thu, 26 Nov 2026 19:03:40 +0200",
-    "category": "Urban Planning and Regional Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
   }
 ]
