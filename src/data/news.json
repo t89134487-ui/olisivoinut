@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20261225",
+    "sourceUrl": "https://yle.fi/a/74-20261225?origin=rss",
+    "title": "Young unemployed individuals criticize the employment office: ”I don't understand why this service exists”",
+    "originalSummary": "Anssi Suvannon mielestä työllisyyspalvelun sähköpostit palvelivat systeemiä, eivätkä auttaneet häntä. Kymmenet nuoret kertovat Ylelle pettyneensä työkkäriin.",
+    "analysis": "Young jobseekers in Finland have expressed deep frustration with public employment services, describing them as bureaucratic control mechanisms rather than helpful resources for finding work, despite counter-arguments from officials citing high satisfaction in broader surveys. Public employment services must transition from bureaucratic compliance checks toward individualized, high-value career counseling to effectively address structural unemployment. The current administrative focus on mandatory activity reporting risks alienating young workers, and reforms should prioritize targeted skill-matching and practical support over rigid bureaucratic metrics.",
+    "publishedAt": "Sun, 20 Dec 2026 09:03:40 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20262695",
+    "sourceUrl": "https://yle.fi/a/74-20262695?origin=rss",
+    "title": "Kari Enqvist's Column: Critics who rant about the uselessness of science are right, even if they don't understand it themselves",
+    "originalSummary": "Vain jälkiviisas osaa erotella hyödyllisen ja hyödyttömän tutkimuksen toisistaan, ja silloinkin kannattaa malttaa vähintään sata vuotta, Enqvist toteaa.",
+    "analysis": "The article discusses the public perception of state funding for seemingly useless scientific research, drawing parallels to high-risk startup investments where many fail but foundational breakthroughs like electricity eventually emerge. While critics correctly point out that much research yields no immediate, tangible return, viewing science purely through an ultra-pragmatic, short-term lens stifles long-term innovation and societal progress. State research funding should embrace this inherent uncertainty rather than demanding immediate, predictable economic paybacks, as foundational curiosity-driven research remains the bedrock of broader societal prosperity and education.",
+    "publishedAt": "Sun, 20 Dec 2026 07:00:45 +0200",
+    "category": "Education & Science Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262506",
     "sourceUrl": "https://yle.fi/a/74-20262506?origin=rss",
     "title": "Mayor of Helsinki: Teachers and schools should be able to decide whether a child studies Finnish as a native language or not",
@@ -526,27 +548,5 @@
     "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259173",
-    "sourceUrl": "https://yle.fi/a/74-20259173?origin=rss",
-    "title": "Centre Party tables its adjustment list: pensions currently in payment excluded from cuts",
-    "originalSummary": "Oppositiopuolue keskusta on julkaissut talouspoliittisen ohjelmansa seuraavalle vaalikaudelle.",
-    "analysis": "The Finnish Centre Party released its economic policy program for the upcoming electoral term, proposing 9.4 billion euros in gross budget adjustments, consisting of 70 percent spending cuts and 30 percent tax increases. The plan protects children, pensions currently in payment, basic social security, and defense from index freezes, while targeting administrative savings through artificial intelligence, social security reforms, and reductions in regional government and higher education spending. While targeted spending restraint is necessary for fiscal sustainability, protecting large expenditure categories like current pensions limits adjustment efficiency and shifts the burden disproportionately to other sectors. The proposal should be supported regarding its structural modernization and AI-driven administrative savings, but the exclusion of major entitlement categories should be rejected in favor of a more comprehensive expenditure review to ensure long-term debt stabilization.",
-    "publishedAt": "Fri, 27 Nov 2026 10:24:11 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259280",
-    "sourceUrl": "https://yle.fi/a/74-20259280?origin=rss",
-    "title": "Lieksa to Pay a 100-Euro Christmas Bonus to All Employees – City Manager Pirre Vuojärvi Conceptualized the Reward",
-    "originalSummary": "Kuntien kaikille työntekijöilleen maksamat tulospalkkiot ovat harvinaisia. Lieksa haluaa palkita työntekijänsä hyvästä taloudenpidosta.",
-    "analysis": "The city of Lieksa has decided to pay a one-time 100-euro performance bonus to all full-time permanent and fixed-term employees who have worked for at least four months, following stronger-than-expected financial results for 2026. While such uniform bonuses are rare in the municipal sector due to tightening future budgets, this discretionary reward aims to boost employee morale during challenging economic times. From an economic perspective, while a one-time bonus has a limited total fiscal impact of around 30,000 to 40,000 euros, it risks setting unsustainable expectations in a tightening municipal financial climate. Therefore, the proposal should be rejected in favor of prioritizing long-term fiscal consolidation and structural financial resilience.",
-    "publishedAt": "Fri, 27 Nov 2026 10:03:03 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
