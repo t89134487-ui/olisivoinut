@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262950",
+    "sourceUrl": "https://yle.fi/a/74-20262950?origin=rss",
+    "title": "Declining Number of Children Threatens Teachers with Unemployment",
+    "originalSummary": "Opettajien työn muutoksista on neuvoteltu tänä vuonna yli 50 kunnassa. Suurin osa työpaikoista katoaa eläköitymisten kautta.",
+    "analysis": "A sharp decline in student numbers across Finland, driven by demographic shifts, is leading to reduced teaching hours, school closures, and municipal cooperation negotiations that threaten teachers with job losses or reduced hours. While this structural adjustment is a necessary fiscal response to shrinking populations and declining state subsidies, it risks creating regional labor market mismatches and long-term unemployment. Addressing this challenge requires proactive municipal workforce planning and targeted retraining programs rather than reactive downsizing to maintain educational quality and labor market mobility.",
+    "publishedAt": "Mon, 21 Dec 2026 18:34:53 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20261225",
     "sourceUrl": "https://yle.fi/a/74-20261225?origin=rss",
     "title": "Young unemployed individuals criticize the employment office: ”I don't understand why this service exists”",
@@ -537,16 +548,5 @@
     "category": "Education Policy",
     "isFromSummary": false,
     "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259422",
-    "sourceUrl": "https://yle.fi/a/74-20259422?origin=rss",
-    "title": "Soste Secretary General: AI brings many benefits to assessing the need for care",
-    "originalSummary": "Pääsihteerin mukaan tekoälyyn pitää kuitenkin suhtautua varauskella.",
-    "analysis": "According to Yle, Finland's Constitutional Law Committee has approved legislation allowing medical devices utilizing artificial intelligence to assess patients' need for care starting in spring 2027, provided a human retains ultimate responsibility. Soste Secretary General Vertti Kiukas notes that AI could improve healthcare efficiency, reduce queues, and detect illnesses earlier, though he warns that wellbeing services counties' budget pressures could lead to AI being trained to overly restrict access to professionals, alongside heightened risks of health data leaks. Integrating AI addresses pressing capacity challenges in public healthcare, yet its effectiveness and safety depend on strict data protection and clear oversight ensuring cost-saving priorities do not compromise patient access.",
-    "publishedAt": "Fri, 27 Nov 2026 19:05:25 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
   }
 ]
