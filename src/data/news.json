@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263579",
+    "sourceUrl": "https://yle.fi/a/74-20263579?origin=rss",
+    "title": "HS Poll: Majority Assess Orpo Performed Poorly",
+    "originalSummary": "Vastaajista 61 prosenttia arvioi pääministerin onnistuneen tehtävissään joko melko huonosti tai erittäin huonosti.",
+    "analysis": "A recent poll shows that 61 percent of respondents believe Prime Minister Petteri Orpo and 58 percent believe the government have handled their duties poorly, marking a low point in public approval. Meanwhile, ministers like Elina Valtonen and Antti Häkkänen received higher ratings, while Riikka Purra and Wille Rydman faced significant criticism alongside the Prime Minister. Public dissatisfaction with the sitting government's leadership reflects growing friction over ongoing economic reforms and fiscal tightening. Maintaining broad public trust is essential for implementing structural changes, and declining approval ratings signal a need for clearer communication regarding the long-term economic necessity of these measures to secure sustainable public backing for fiscal consolidation.",
+    "publishedAt": "Tue, 22 Dec 2026 02:21:41 +0200",
+    "category": "Domestic Politics",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20262950",
     "sourceUrl": "https://yle.fi/a/74-20262950?origin=rss",
     "title": "Declining Number of Children Threatens Teachers with Unemployment",
@@ -537,16 +548,5 @@
     "category": "Local Government",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20257066",
-    "sourceUrl": "https://yle.fi/a/74-20257066?origin=rss",
-    "title": "Incident in Dormitory Thwarted a Youth's Independence – Case Reflects Situation in Vocational Special Education Institutions",
-    "originalSummary": "Vaara- ja uhkatilanteet ovat lisääntyneet ammatillisissa erityisoppilaitoksissa oppivelvollisuuden laajentamisen jälkeen.",
-    "analysis": "According to Yle and Ministry of Education and Culture officials, Finland's 2021 extension of compulsory education to age 18 has contributed to a rise in security incidents within vocational special education institutions. While the reform aimed to curb social exclusion, using educational institutions as a default safety net for complex behavioral and psychiatric needs strains school resources and compromises student safety.\n\nRather than repealing compulsory education, the policy framework should be improved through stronger coordination with wellbeing services counties and adjusted placement criteria. Students requiring intensive clinical or rehabilitative support should be directed toward appropriate healthcare and social services rather than burdening vocational schools with tasks beyond their educational mandate.",
-    "publishedAt": "Sat, 28 Nov 2026 07:30:08 +0200",
-    "category": "Education Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-latest"
   }
 ]
