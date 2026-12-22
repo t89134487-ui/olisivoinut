@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263607",
+    "sourceUrl": "https://yle.fi/a/74-20263607?origin=rss",
+    "title": "Finland to join NATO's permanent air and missile defense surveillance",
+    "originalSummary": "Liittymisen myötä Naton ilmajohto voi ja turvata Suomen alueellista koskemattomuutta Puolustusvoimien kanssa.",
+    "analysis": "Finland is joining NATO's integrated air and missile defense permanent surveillance operations starting early next year, allowing NATO air command to help safeguard Finnish airspace alongside national forces. This integration significantly strengthens deterrence and defense readiness by embedding Finland into a collective security architecture while maintaining national control over routine monitoring assets. Participating in this collective framework is a highly efficient and necessary step to enhance regional security and deter potential aggression at a lower marginal cost than purely unilateral deterrence. This policy decision should be fully supported as a vital enhancement to national defense integration.",
+    "publishedAt": "Tue, 22 Dec 2026 09:26:59 +0200",
+    "category": "Defense and Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20263579",
     "sourceUrl": "https://yle.fi/a/74-20263579?origin=rss",
     "title": "HS Poll: Majority Assess Orpo Performed Poorly",
@@ -535,17 +546,6 @@
     "analysis": "The Green Party and the Left Alliance have submitted a parliamentary interpellation challenging the government's current nature and environmental policies. Such parliamentary measures are a core mechanism for holding the executive accountable on legislative and regulatory commitments, particularly regarding conservation targets and ecological sustainability. While interpellations often serve as political signaling from the opposition, substantive debates on nature policy are essential for balancing economic development with long-term ecological preservation. This specific policy challenge should be used constructively to press the government for transparent impact assessments on biodiversity, ensuring that environmental commitments are met efficiently without imposing disproportionate economic burdens.",
     "publishedAt": "Tue, 01 Dec 2026 09:40:51 +0200",
     "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259323",
-    "sourceUrl": "https://yle.fi/a/74-20259323?origin=rss",
-    "title": "Janne Antikainen is Kotka's new mayor",
-    "originalSummary": "Kotkan kaupunginjohtajahaun loppusuoralle etenivät Janne Antikainen ja Marko Karvinen.",
-    "analysis": "The Kotka city council elected Janne Antikainen as the municipality's new mayor with a vote of 36 to 15, succeeding Esa Sirviö. Antikainen brings a background as a development director at consulting firm MDI and holds a longstanding personal and academic connection to the region. Strong municipal leadership is essential for steering local economic development and administrative efficiency, especially in growing industrial towns facing structural transitions. Antikainen's appointment should be supported, as his combination of private sector consulting experience and academic familiarity with the region's networks provides a solid foundation for pragmatic local governance.",
-    "publishedAt": "Mon, 30 Nov 2026 18:26:10 +0200",
-    "category": "Local Government",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
