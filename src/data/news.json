@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20262203",
+    "sourceUrl": "https://yle.fi/a/74-20262203?origin=rss",
+    "title": "Researcher: An Easy Solution to Unemployment Exists but Goes Unused: 'Low-Hanging Fruit'",
+    "originalSummary": "Suomessa alkaa vuositasolla noin puoli miljoonaa työttömyysjaksoa. Tutkijan mukaan hallituksen toimet ovat osuneet vain murto-osaan.",
+    "analysis": "Finnish labor researcher Satu Pyöriä criticizes the government's employment policy for relying excessively on benefit cuts and supply-side incentives while neglecting fundamental structural barriers such as the lack of post-basic education among half a million working-age people. Squeezing social security during an economic downturn yields limited employment gains while cutting vocational training and adult education allowances weakens workers' ability to adapt to changing labor market demands. Rather than relying solely on punitive benefit adjustments, employment policy must be recalibrated to prioritize targeted adult reskilling and basic educational qualification, directly tackling structural unemployment where market mechanisms alone fail.",
+    "publishedAt": "Tue, 22 Dec 2026 16:58:42 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20263607",
     "sourceUrl": "https://yle.fi/a/74-20263607?origin=rss",
     "title": "Finland to join NATO's permanent air and missile defense surveillance",
@@ -535,17 +546,6 @@
     "analysis": "Finnish wellbeing services counties have increasingly restricted disability services and rejected rectification requests, citing the implementation of the new disability act and stricter financial constraints compared to previous municipal practices. While administrative courts have frequently overturned these decisions due to inadequate needs assessments or legal misinterpretations, the counties maintain they are adhering strictly to the law and prioritizing general legislation over specialized disability provisions. Balancing fiscal sustainability with legal compliance is essential for wellbeing areas, but restrictive practices risk undermining the fundamental rights and individual support systems guaranteed to vulnerable populations. Consequently, the implementation of the new legislation requires closer nationwide oversight and standardized evaluation criteria to ensure that cost-containment measures do not systematically compromise statutory care.",
     "publishedAt": "Wed, 02 Dec 2026 06:15:35 +0200",
     "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259882",
-    "sourceUrl": "https://yle.fi/a/74-20259882?origin=rss",
-    "title": "Green Party and Left Alliance Submit Interpellation on Government Nature Policy",
-    "originalSummary": "",
-    "analysis": "The Green Party and the Left Alliance have submitted a parliamentary interpellation challenging the government's current nature and environmental policies. Such parliamentary measures are a core mechanism for holding the executive accountable on legislative and regulatory commitments, particularly regarding conservation targets and ecological sustainability. While interpellations often serve as political signaling from the opposition, substantive debates on nature policy are essential for balancing economic development with long-term ecological preservation. This specific policy challenge should be used constructively to press the government for transparent impact assessments on biodiversity, ensuring that environmental commitments are met efficiently without imposing disproportionate economic burdens.",
-    "publishedAt": "Tue, 01 Dec 2026 09:40:51 +0200",
-    "category": "Environment",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
