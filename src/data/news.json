@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263914",
+    "sourceUrl": "https://yle.fi/a/74-20263914?origin=rss",
+    "title": "Defence Committee Chair on probable drone: 'A truly serious situation'",
+    "originalSummary": "Puolustusvaliokunnan puheenjohtaja ja kokoomuksen kansanedustaja Heikki Autto pitää tapausta Suomen kannalta huolestuttavana.",
+    "analysis": "According to Yle, Finnish Defence Minister Antti Häkkänen authorized the Air Force under Section 34 of the Territorial Surveillance Act to shoot down a probable unmanned aircraft in North Ostrobothnia, an incident Defence Committee Chair Heikki Autto called serious and exceptional amid heightened regional air warfare. President Alexander Stubb and Prime Minister Petteri Orpo commended the authorities' handling of the incident, with Stubb noting he has been in contact with Finland's allies. Executing interception powers in sparsely populated areas addresses the necessity of defending territorial integrity while prioritizing civilian safety, demonstrating the operational utility of existing legal frameworks. At the same time, as Autto noted regarding a potential Defence Committee review, determining whether current deterrence and airspace protocols require refinement depends on establishing the drone's origin, purpose, and cargo through ongoing investigations.",
+    "publishedAt": "Wed, 23 Dec 2026 15:47:28 +0200",
+    "category": "Defence Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20262203",
     "sourceUrl": "https://yle.fi/a/74-20262203?origin=rss",
     "title": "Researcher: An Easy Solution to Unemployment Exists but Goes Unused: 'Low-Hanging Fruit'",
@@ -535,17 +546,6 @@
     "analysis": "An erroneous property tax calculation by the Tax Administration created an 800,000-euro shortfall in Äänekoski's projected revenues, forcing the city council to reopen its budget and plan for future spending cuts and potential tax hikes. While relying on preliminary state tax forecasts is standard municipal practice, unexpected data discrepancies of this magnitude undermine fiscal planning and expose local governments to severe budgetary instability. To mitigate these risks, the state must improve the accuracy and timeliness of its property tax data systems, ensuring municipalities can rely on stable revenue estimates without resorting to reactive tax increases.",
     "publishedAt": "Thu, 03 Dec 2026 08:40:16 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260000",
-    "sourceUrl": "https://yle.fi/a/74-20260000?origin=rss",
-    "title": "This is how welfare areas justify why they do not grant services to people with disabilities: \"We comply with the law\"",
-    "originalSummary": "Ylen tuoreessa selvityksessä käy ilmi, että vammaisten elämä on vaikeutunut viime vuosina. Neljä hyvinvointialuetta kommentoi toimintaansa.",
-    "analysis": "Finnish wellbeing services counties have increasingly restricted disability services and rejected rectification requests, citing the implementation of the new disability act and stricter financial constraints compared to previous municipal practices. While administrative courts have frequently overturned these decisions due to inadequate needs assessments or legal misinterpretations, the counties maintain they are adhering strictly to the law and prioritizing general legislation over specialized disability provisions. Balancing fiscal sustainability with legal compliance is essential for wellbeing areas, but restrictive practices risk undermining the fundamental rights and individual support systems guaranteed to vulnerable populations. Consequently, the implementation of the new legislation requires closer nationwide oversight and standardized evaluation criteria to ensure that cost-containment measures do not systematically compromise statutory care.",
-    "publishedAt": "Wed, 02 Dec 2026 06:15:35 +0200",
-    "category": "Social Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
