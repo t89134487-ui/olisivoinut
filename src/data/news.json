@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264013",
+    "sourceUrl": "https://yle.fi/a/74-20264013?origin=rss",
+    "title": "Defense Minister Antti Häkkänen on Pyhäjärvi missile: It is about Russia, and that makes it serious",
+    "originalSummary": "Häkkänen korostaa tapauksen vakavuutta riippumatta siitä, lähettikö Venäjä ohjuksen tahallaan vai vahingossa.",
+    "analysis": "Finnish Defense Minister Antti Häkkänen stated that a Russian cruise missile entering Finnish airspace is a gravely serious incident, holding Russia fully responsible regardless of intent. This situation highlights the heightened risks of Russia's war in Europe and underscores the absolute necessity of robust national territorial defense and deepened Nordic military cooperation. Finland must continue strengthening its alliance frameworks, such as joint airspace surveillance with Sweden and integration within NATO, to effectively deter and respond to escalating security threats.",
+    "publishedAt": "Fri, 25 Dec 2026 17:05:00 +0200",
+    "category": "Foreign Policy and Security",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264000",
+    "sourceUrl": "https://yle.fi/a/74-20264000?origin=rss",
+    "title": "Expert: Intentionality cannot be ruled out – missile could destroy an apartment building",
+    "originalSummary": "Sota-analyytikko Emil Kastehelmi arvioi jutussa H-101-risteilyohjuksen tuhovoimaa.",
+    "analysis": "According to Finnish President Alexander Stubb and Prime Minister Petteri Orpo, the Finnish Air Force shot down a Russian Kh-101 cruise missile, with no current indications that it was intentionally directed at Finland. Speaking to Yle, Black Bird Group war analyst Emil Kastehelmi assessed that while a nuclear payload is extremely unlikely, the missile carries heavy destructive potential capable of devastating an entire apartment building, and he noted that limited available information alongside hostile Russian rhetoric means intentionality cannot yet be completely ruled out.\n\nFrom a defense and security policy standpoint, intercepting an unidentified cruise missile reflects the practical necessity of continuous air defense readiness to protect civilian infrastructure and national airspace. At the same time, balancing cautious official communication with keeping all investigative scenarios open supports a measured, evidence-based response as authorities examine the recovered missile and verify the circumstances of the incident.",
+    "publishedAt": "Fri, 25 Dec 2026 13:13:58 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20263914",
     "sourceUrl": "https://yle.fi/a/74-20263914?origin=rss",
     "title": "Defence Committee Chair on probable drone: 'A truly serious situation'",
@@ -524,28 +546,6 @@
     "analysis": "Former Polish general Andrzej Fałkowski warns that Europe's heavy military spending risks draining resources from essential public sectors like healthcare, education, and technology. While defense is necessary, efficiency and strategic allocation matter more than rigid GDP spending percentages. Focusing solely on military volume threatens long-term economic stability and public support.\n\nFrom a policy perspective, military readiness must be balanced with foundational economic strength to ensure sustainable security. Blindly escalating defense budgets without optimizing resource allocation risks creating hollow deterrence while undermining the societal foundations it aims to protect.",
     "publishedAt": "Thu, 03 Dec 2026 09:40:24 +0200",
     "category": "Defense and Security",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260035",
-    "sourceUrl": "https://yle.fi/a/74-20260035?origin=rss",
-    "title": "MTS Survey: Increasing number of Finns assess the military situation in Finland's neighboring areas as more threatening",
-    "originalSummary": "Tuki Suomen Nato-jäsenyydelle ja maanpuolustukselle on pysynyt vahvana, kertoo Maanpuolustustiedotuksen mielipidetutkimus.",
-    "analysis": "A recent MTS survey reveals that an increasing majority of Finns view their security environment as more threatening, driven by concerns over Russia and the reliability of U.S. defense commitments, while strong support for NATO membership and national defense remains intact. This shift underscores a pragmatic public realization that European nations must shoulder greater collective defense responsibilities in an increasingly unstable geopolitical landscape. Policymakers should respond to these legitimate threat perceptions by steadily sustaining defense investments and modernizing capabilities, as robust deterrence is essential to safeguard national sovereignty and maintain public confidence in long-term security.",
-    "publishedAt": "Thu, 03 Dec 2026 09:00:35 +0200",
-    "category": "Defense and Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20259704",
-    "sourceUrl": "https://yle.fi/a/74-20259704?origin=rss",
-    "title": "An 800,000-Euro Error in Tax Data Forces Äänekoski to Revise Its Budget",
-    "originalSummary": "Äänekosken kaupunki muutti jo hyväksyttyä talousarvioesitystä, koska kiinteistöverojen tuotto oli arvioitu liian suureksi. Syynä oli virhe verottajan tiedoissa.",
-    "analysis": "An erroneous property tax calculation by the Tax Administration created an 800,000-euro shortfall in Äänekoski's projected revenues, forcing the city council to reopen its budget and plan for future spending cuts and potential tax hikes. While relying on preliminary state tax forecasts is standard municipal practice, unexpected data discrepancies of this magnitude undermine fiscal planning and expose local governments to severe budgetary instability. To mitigate these risks, the state must improve the accuracy and timeliness of its property tax data systems, ensuring municipalities can rely on stable revenue estimates without resorting to reactive tax increases.",
-    "publishedAt": "Thu, 03 Dec 2026 08:40:16 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
