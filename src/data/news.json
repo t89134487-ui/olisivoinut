@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264002",
+    "sourceUrl": "https://yle.fi/a/74-20264002?origin=rss",
+    "title": "Was the Christmas surprise a Russian plot or an accident? Military sources assess the Pyhäjärvi missile to Yle",
+    "originalSummary": "Ohjuksen tahallisuutta tulee olemaan vaikea selvittää, sanoo kolme Ylen kuulemaa sotilas- ja puolustuslähdettä.",
+    "analysis": "According to Yle's military sources, President Alexander Stubb, and Defense Minister Antti Häkkänen, Finland's interception of a Russian KH-101 cruise missile over Pyhäjärvi was an operational and defense-policy necessity, even though officials currently lean toward assuming the incursion was unintentional. Stubb stated that an advance warning from St. Petersburg air traffic control supports the assumption of an accident, while Häkkänen emphasized the severity of a cruise missile entering from a hostile state. Military sources told Yle that shooting down the missile with fighter jets was required to protect populated areas and military sites like the Haapajärvi ammunition depot, avoid leaving the threat for Sweden to handle, and demonstrate credible deterrence.\n\nFrom a policy perspective, the incident highlights the challenge of balancing strict airspace defense with cautious diplomacy under uncertain intelligence conditions. Military sources stress that Finnish defense actions cannot rely on Russian communications, which could be meant to test or provoke, and note that technical investigations may not conclusively establish intent. Maintaining rapid aerial interception readiness regardless of external warnings, alongside measured diplomatic channels such as summoning the ambassador and preserving high-level communication as Stubb outlined, offers a way to safeguard national security while avoiding premature escalation.",
+    "publishedAt": "Fri, 25 Dec 2026 20:00:40 +0200",
+    "category": "Defense and Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264007",
+    "sourceUrl": "https://yle.fi/a/74-20264007?origin=rss",
+    "title": "Border Guard releases photo of shot-down Russian cruise missile",
+    "originalSummary": "Viranomaiset kertoivat uusia tietoja venäläisestä risteilyohjuksesta. Kuvasta näkyy, miltä ohjus ja sen putoamispaikka näyttävät Pihtiputaalla.",
+    "analysis": "According to Yle, President Alexander Stubb stated that the Finnish Air Force shot down a Russian H-101 cruise missile over Pyhäjärvi after it entered Finnish airspace for roughly half an hour, while emphasizing that Finland faces no military threat. National Police Commissioner Ilkka Koskimäki and the Border Guard indicated there is no initial evidence of an intentional act, whereas war analyst Emil Kastehelmi cautioned that intentionality cannot be definitively ruled out. Following the interception, the Foreign Ministry summoned the Russian ambassador for an explanation and consulted with the United States. Evaluating this response, intercepting an errant missile heading toward areas where it could pose danger demonstrates the necessity and operational efficiency of active airspace defense for public safety. Combining decisive defensive action with a formal criminal investigation, transparent communication, and measured diplomatic engagement enables authorities to uphold national sovereignty and establish the facts while limiting the risk of unnecessary escalation.",
+    "publishedAt": "Fri, 25 Dec 2026 16:41:33 +0200",
+    "category": "Defense and Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264013",
     "sourceUrl": "https://yle.fi/a/74-20264013?origin=rss",
     "title": "Defense Minister Antti Häkkänen on Pyhäjärvi missile: It is about Russia, and that makes it serious",
@@ -524,28 +546,6 @@
     "analysis": "The Finnish Parliament's Constitutional Law Committee is reviewing the potential removal of MP Timo Vornanen from office following his final, eight-month conditional prison sentence for offenses including firearm discharge. Vornanen delivered an 81-page statement to the committee, which must now evaluate whether his actions demonstrate a severe breach of the trust and respect required for a parliamentary mandate under the Finnish Constitution. The constitutional mechanism for removing an MP convicted of a deliberate crime safeguards the integrity and democratic legitimacy of the legislature. Allowing convicted individuals to retain parliamentary seats undermines public trust in state institutions and legislative accountability. Therefore, when a representative's criminal actions thoroughly forfeit public trust, the Constitutional Law Committee should proceed with recommending the termination of the mandate to uphold institutional standards.",
     "publishedAt": "Thu, 03 Dec 2026 09:47:45 +0200",
     "category": "Constitutional Law",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260334",
-    "sourceUrl": "https://yle.fi/a/74-20260334?origin=rss",
-    "title": "Non-Discrimination Ombudsman: Sinimusta Liike should be removed from the party register",
-    "originalSummary": "Suomi loukkaa kansanvälisiä velvoitteitaan, jos puolueen sallitaan osallistua eduskuntavaaleihin, yhdenvertaisuusvaltuutettu sanoo.",
-    "analysis": "Non-Discrimination Ombudsman Rainer Hiltunen has called on the Ministry of Justice, Prosecutor General, and Police Board to remove the ethno-nationalist Sinimusta Liike from the party register and dissolve it before the parliamentary elections, citing its openly racist and discriminatory platform. Allowing organizations that fundamentally reject constitutional equality and international human rights obligations to participate in democratic elections undermines the rule of law and international commitments. Therefore, enforcing legal mechanisms to disqualify such entities is a necessary and proportionate measure to protect public order and democratic integrity.",
-    "publishedAt": "Thu, 03 Dec 2026 09:42:41 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20258946",
-    "sourceUrl": "https://yle.fi/a/74-20258946?origin=rss",
-    "title": "Former NATO General's Biggest Security Concern Surprises: \"I Always Said We Use Too Much\"",
-    "originalSummary": "Puolan puolustusbudjetista aikanaan vastannut entinen Nato-kenraali kertoo Ylelle, miten liika varustautuminen voi heikentää yhteiskuntaa ja lopulta myös puolustusta.",
-    "analysis": "Former Polish general Andrzej Fałkowski warns that Europe's heavy military spending risks draining resources from essential public sectors like healthcare, education, and technology. While defense is necessary, efficiency and strategic allocation matter more than rigid GDP spending percentages. Focusing solely on military volume threatens long-term economic stability and public support.\n\nFrom a policy perspective, military readiness must be balanced with foundational economic strength to ensure sustainable security. Blindly escalating defense budgets without optimizing resource allocation risks creating hollow deterrence while undermining the societal foundations it aims to protect.",
-    "publishedAt": "Thu, 03 Dec 2026 09:40:24 +0200",
-    "category": "Defense and Security",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
