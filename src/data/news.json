@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264051",
+    "sourceUrl": "https://yle.fi/a/74-20264051?origin=rss",
+    "title": "Finland and Russian border authorities to meet early next week – Finland wants to know why a missile crossed the border",
+    "originalSummary": "Viranomaislähde kertoo suunnitellusta tapaamisesta Ylelle. Ylen tietojen mukaan myös ulkopolitiikan johto harkitsee yhteydenottoa Venäjään.",
+    "analysis": "Finnish and Russian border authorities are set to meet following an incident where a Russian cruise missile entered Finnish airspace, with initial assessments suggesting a guidance failure rather than a deliberate attack. Maintaining direct diplomatic and security channels for such border violations is crucial for preventing accidental escalation and verifying intent through tangible data. Finland should vigorously pursue a transparent bilateral accounting of the navigation failure while leveraging recovered missile electronics to independently confirm technical details, ensuring deterrence remains intact without needlessly inflaming regional tensions.",
+    "publishedAt": "Sat, 26 Dec 2026 16:21:41 +0200",
+    "category": "Foreign Policy and Security",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264036",
+    "sourceUrl": "https://yle.fi/a/74-20264036?origin=rss",
+    "title": "Experts: Russia is intentionally testing Finland",
+    "originalSummary": "Tapauksia tulee todennäköisesti lisää, Venäjä-asiantuntijat arvioivat.",
+    "analysis": "Following suspected airspace violations by Russia, Finnish experts debate whether the incidents were intentional provocations or accidents, discussing the balance between diplomatic restraint and firmer deterrence. While cautious official messaging aims to preserve diplomatic channels, underreacting risks signaling vulnerability and emboldening further hybrid operations. Finland and its Western allies should strengthen deterrence through targeted sanctions and increased maritime oversight rather than relying solely on diplomatic ambiguity to manage geopolitical friction.",
+    "publishedAt": "Sat, 26 Dec 2026 15:24:10 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264042",
+    "sourceUrl": "https://yle.fi/a/74-20264042?origin=rss",
+    "title": "Why Was an Emergency Alert Not Issued When Finland Had Advance Information About the Missile, Asks SDP's Kari: 'It Flew Near Populated Areas'",
+    "originalSummary": "Pyhäjärven ja Suomenlahden alueloukkauksilla on yhteinen nimittäjä, sanoo kokoomuksen Autto. Venäjä varustaa Kaliningradia ja kuljettaa aseita yli Suomenlahden.",
+    "analysis": "Finnish Member of Parliament Mika Kari has questioned why civil protection authorities did not trigger an emergency warning when a Russian cruise missile entered Finnish airspace, despite having advance detection. While authorities cited incomplete information regarding the object's payload, Kari and Defence Committee Chair Heikki Autto emphasized the severe public safety risks of unverified munitions transiting near populated areas amidst broader regional tensions. Maintaining overly strict criteria for civil defense alerts risks public safety during high-velocity aerial incidents where waiting for complete verification is impractical. Alert thresholds should be adjusted to allow rapid, precautionary public warnings based on trajectory and potential kinetic threat alone, balancing timely civil preparedness without causing undue alarm.",
+    "publishedAt": "Sat, 26 Dec 2026 13:22:09 +0200",
+    "category": "Defense and Security",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264038",
+    "sourceUrl": "https://yle.fi/a/74-20264038?origin=rss",
+    "title": "Mikko Savola: Defence Committee Should Have Been Informed Faster - 'Not a Similar Case to Drone Sightings'",
+    "originalSummary": "Puolustusvaliokunnan varapuheenjohtaja Mikko Savolan mukaan valiokuntaa olisi informoitava nopeammin risteilyohjuksesta. Myös tiedon tarkkuudessa oli puutteita.",
+    "analysis": "According to Yle, Centre Party MP and Defence Committee Vice Chair Mikko Savola stated that the committee should have received faster and more precise information regarding the interception of a Russian cruise missile. Savola emphasized the need to examine why no public emergency warning was issued and to uphold broad parliamentary oversight that includes the opposition, while expressing full confidence in the authorities' operational handling of the incident. The issue reflects a central governance trade-off in security policy: balancing timely legislative oversight and public communication against the operational need for defence authorities to verify technical details, conduct investigations, and manage cross-border communications before sharing findings. Clarifying information-sharing protocols between security authorities and parliamentary committees can support institutional coordination and cross-party situational awareness, provided procedures preserve investigative accuracy and operational security during active security incidents.",
+    "publishedAt": "Sat, 26 Dec 2026 11:51:59 +0200",
+    "category": "Defence and Security",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264032",
+    "sourceUrl": "https://yle.fi/a/74-20264032?origin=rss",
+    "title": "Nordic and Baltic leaders praise Finland's actions",
+    "originalSummary": "Johtajien mukaan Suomen ilmavoimat toimi nopeasti, kun Suomeen tuli venäläinen ohjus.",
+    "analysis": "According to Yle and a statement published by the Office of the President of Finland, Nordic and Baltic leaders praised the Finnish Air Force for shooting down a Russian cruise missile, stating that increased security risks in the region are solely Russia's responsibility. As NATO allies, the leaders also reaffirmed their commitment to defending allied territory, strengthening regional defense capabilities, and supporting Ukraine for as long as needed. From a security policy perspective, supporters of this approach note that rapid air-defense intervention and unified allied statements reinforce deterrence, protect national airspace, and uphold collective defense commitments. Meanwhile, broader strategic assessments highlight the importance of balancing sustained investments in military readiness with clear diplomatic and crisis-management protocols to mitigate the risk of further escalation.",
+    "publishedAt": "Sat, 26 Dec 2026 09:34:48 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264002",
     "sourceUrl": "https://yle.fi/a/74-20264002?origin=rss",
     "title": "Was the Christmas surprise a Russian plot or an accident? Military sources assess the Pyhäjärvi missile to Yle",
@@ -493,60 +548,5 @@
     "category": "Energy and Economics",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260707",
-    "sourceUrl": "https://yle.fi/a/74-20260707?origin=rss",
-    "title": "Will Seta or immigrant organizations lose STEA grants? Minister Rydman does not want to take a direct position",
-    "originalSummary": "Sosiaali- ja terveysministeri Wille Rydmanin mukaan järjestöavustusten jakoa päivitetään poliittisin voimin.",
-    "analysis": "Social and Health Minister Wille Rydman confirmed that a new proposal for distributing NGO grants is being prepared politically, following his dissatisfaction with the civil service proposal allocating funds outside health and functional capacity criteria. Rydman argues that since identities like being a sexual minority or an immigrant are neither illnesses nor functional limitations, organizations strictly centered on these traits may not qualify under core health objectives. Structuring welfare grants strictly around medicalized definitions of health and functional limitations risks excluding preventative and human rights advocacy work that indirectly supports public well-being. While grant criteria should maintain clear accountability and relevance to public health outcomes, defining eligibility too narrowly based on literal interpretations of sickness risks politicizing funding allocations and dismantling essential support networks for vulnerable groups.",
-    "publishedAt": "Fri, 04 Dec 2026 17:23:41 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260194",
-    "sourceUrl": "https://yle.fi/a/74-20260194?origin=rss",
-    "title": "Housing Construction Collapses to Depression-Era Levels, with No Turnaround in Sight",
-    "originalSummary": "Valtiontuki on pönkittänyt asuntorakentamista. Nyt sitäkin leikataan rajusti.",
-    "analysis": "Finnish housing construction has plunged to historic lows, comparable to the late 1940s, exacerbated by sharp cuts in state housing subsidies and lacking private demand. While state support has heavily sustained the market in recent years, the government's aggressive reduction of interest-subsidized loans threatens to shrink completions further. Rapidly withdrawing state support amidst a severe private sector slump risks crippling the construction industry permanently and worsening long-term housing scarcity. The government should temporarily maintain targeted construction subsidies to stabilize the sector until private demand recovers, rather than compounding the downturn through premature fiscal tightening.",
-    "publishedAt": "Fri, 04 Dec 2026 08:29:20 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260422",
-    "sourceUrl": "https://yle.fi/a/74-20260422?origin=rss",
-    "title": "Swedish Professors Suggest Wage Reductions as a Solution to Finland's Debt Spiral",
-    "originalSummary": "Suomen ja Ruotsin velkakäyrät sojottavat täysin eri suuntiin. Tutkijan mukaan Suomessa on liikaa automaattisesti kasvavia julkisia menoja Ruotsiin verrattuna.",
-    "analysis": "Swedish economic experts suggest that Finland should lower public spending by dismantling index-linked welfare entitlements and implement internal devaluation through wage moderation to tackle its rising debt-to-GDP ratio. While reducing automatic spending and enhancing budget discipline are necessary fiscal reforms to restore long-term macroeconomic stability, forced wage suppression risks dampening domestic consumption and harming growth. Finland should prioritize structural spending reforms and productivity-enhancing investments over blunt wage cuts to achieve sustainable fiscal balance.",
-    "publishedAt": "Fri, 04 Dec 2026 08:00:38 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260140",
-    "sourceUrl": "https://yle.fi/a/74-20260140?origin=rss",
-    "title": "From Which Organizations Are Grants Going to Be Cut the Most – Several Facing Loss of Over One Million Euros in Support",
-    "originalSummary": "Kävimme läpi sosiaali- ja terveysjärjestöille ehdotettujen STEA-avustusten leikkaukset.",
-    "analysis": "The Finnish government is proposing significant cuts of roughly 84 million euros to social and health organizations' STEA grants as part of broader state budget austerity measures, leaving several major NGOs facing severe funding reductions or total elimination of support. While fiscal consolidation is necessary to stabilize public finances, indiscriminate cuts to frontline welfare and support services risk shifting a heavier, more costly burden onto municipalities and the statutory healthcare system. Targeted adjustments focusing strictly on administrative overhead rather than direct client-facing and supportive services would achieve necessary savings while preserving vital societal safety nets.",
-    "publishedAt": "Fri, 04 Dec 2026 07:36:54 +0200",
-    "category": "Social Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260313",
-    "sourceUrl": "https://yle.fi/a/74-20260313?origin=rss",
-    "title": "Timo Vornanen Heard by the Constitutional Law Committee: \"I aim to ensure the committee receives the most comprehensive information possible\"",
-    "originalSummary": "Perustuslakivaliokunnan puheenjohtajan Heikki Vestmanin (kok.) mukaan on mahdollista, että asia tulee täysistunnon käsiteltäväksi jo ennen joulua.",
-    "analysis": "The Finnish Parliament's Constitutional Law Committee is reviewing the potential removal of MP Timo Vornanen from office following his final, eight-month conditional prison sentence for offenses including firearm discharge. Vornanen delivered an 81-page statement to the committee, which must now evaluate whether his actions demonstrate a severe breach of the trust and respect required for a parliamentary mandate under the Finnish Constitution. The constitutional mechanism for removing an MP convicted of a deliberate crime safeguards the integrity and democratic legitimacy of the legislature. Allowing convicted individuals to retain parliamentary seats undermines public trust in state institutions and legislative accountability. Therefore, when a representative's criminal actions thoroughly forfeit public trust, the Constitutional Law Committee should proceed with recommending the termination of the mandate to uphold institutional standards.",
-    "publishedAt": "Thu, 03 Dec 2026 09:47:45 +0200",
-    "category": "Constitutional Law",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
