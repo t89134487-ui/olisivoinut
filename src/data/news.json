@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264089",
+    "sourceUrl": "https://yle.fi/a/74-20264089?origin=rss",
+    "title": "Missile flew from Russia into Finland – mayor hopes for more information earlier",
+    "originalSummary": "Kunnan operatiivisen johdon olisi ollut hyvä saada tieto seudun ylittävästä tuntemattomasta esineestä, arvioi Savonlinnan kaupunginjohtaja Ding Ma.",
+    "analysis": "According to Yle, a Russian H-101 cruise missile flew over several municipalities in eastern Finland before being shot down in Pyhäjärvi, sparking a policy debate over Finland's emergency alert system after no broad public warning was issued during the flight. Social Democratic MP and Defense Committee member Mika Kari questioned why an alert was not activated given that authorities had advance notice and the missile passed near populated areas, and the issue is set to be discussed in Parliament's Defense Committee. By contrast, municipal leaders including Leppävirta Mayor Matti Raatikainen, Pyhäjärvi Mayor Henrik Kiviniemi, and Kuopio Administrative Director Tero Oinonen supported the decision not to issue a wide alert, noting that the missile's path lasted just over half an hour, the eventual interception site was initially uncertain, and a broad warning could have caused widespread alarm without offering residents practical protective options. Savonlinna Mayor Ding Ma similarly agreed against alerting all residents unnecessarily, while calling for clearer guidelines so city operational leaders are informed before learning of incidents through the media and can reassure residents and visitors. From a civil preparedness perspective, this case highlights the policy trade-off between minimizing public panic or alert fatigue and ensuring rapid information sharing between defense authorities and local officials, suggesting that parliamentary review of communication thresholds and municipal notification protocols addresses a central operational gap.",
+    "publishedAt": "Sun, 27 Dec 2026 14:36:57 +0200",
+    "category": "Defense and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20263026",
     "sourceUrl": "https://yle.fi/a/74-20263026?origin=rss",
     "title": "Yle Poll: Pensioners Reject Cuts to Their Own Pensions – Future Pensions Could Be Cut, They Say",
@@ -537,16 +548,5 @@
     "category": "Environmental Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20260988",
-    "sourceUrl": "https://yle.fi/a/74-20260988?origin=rss",
-    "title": "Police Suspect Gross Environmental Crime on Fell Damaged by State-Owned Company's ATVs",
-    "originalSummary": "Valtio-omisteinen Kemijoki oy haluaa Ailangantunturille voimalan, jota enemmistö paikallisista vastustaa.",
-    "analysis": "Lapland police have launched a preliminary investigation into suspected gross environmental damage after state-majority-owned Kemijoki Oy used heavy equipment and ATVs for soil research on Ailangantunturi, destroying protected springs in the process. While energy infrastructure projects like pumped-storage hydroelectric plants are crucial for national grid balancing and green transition goals, corporate actors must strictly adhere to environmental laws and permitting processes. Bypassing regulatory frameworks and damaging fragile ecosystems undermines public trust and creates negative externalities that outweigh short-term energy development benefits. Therefore, this project should be halted until rigorous environmental impact assessments are completed and all legal safeguards are respected.",
-    "publishedAt": "Mon, 07 Dec 2026 12:18:34 +0200",
-    "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
