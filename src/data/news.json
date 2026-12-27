@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20263026",
+    "sourceUrl": "https://yle.fi/a/74-20263026?origin=rss",
+    "title": "Yle Poll: Pensioners Reject Cuts to Their Own Pensions – Future Pensions Could Be Cut, They Say",
+    "originalSummary": "Ylen kyselyn mukaan eläkeläiset eivät halua tinkiä nykyisistä eläkkeistään julkisen talouden kuntoon laittamiseksi.",
+    "analysis": "According to a Yle survey conducted by Taloustutkimus, three-quarters of Finnish full-pension recipients oppose cuts to pensions currently in payment—such as index freezes or higher pension taxation—while nearly half are open to limiting cuts to future pensions, and roughly three-quarters favor focusing any reductions primarily on pensions exceeding 3,000 euros per month. From a fiscal and social policy standpoint, shielding current pensions protects the predictability and purchasing power of lower-income retirees, as reflected in the stronger opposition among those receiving under 2,000 euros. At the same time, excluding current pensions from fiscal consolidation narrows the savings base and shifts a larger adjustment burden onto future retirees and working-age taxpayers, raising questions of intergenerational equity. Evaluating pension reform therefore requires weighing targeted measures on higher pensions and gradual adjustments against broad fiscal sustainability and the equitable distribution of public finance pressures across generations.",
+    "publishedAt": "Sun, 27 Dec 2026 05:30:35 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264060",
     "sourceUrl": "https://yle.fi/a/74-20264060?origin=rss",
     "title": "Lindberg: Airborne Radar Surveillance Aircraft Would Be NATO's Most Concrete Support for Finland",
@@ -535,17 +546,6 @@
     "analysis": "Lapland police have launched a preliminary investigation into suspected gross environmental damage after state-majority-owned Kemijoki Oy used heavy equipment and ATVs for soil research on Ailangantunturi, destroying protected springs in the process. While energy infrastructure projects like pumped-storage hydroelectric plants are crucial for national grid balancing and green transition goals, corporate actors must strictly adhere to environmental laws and permitting processes. Bypassing regulatory frameworks and damaging fragile ecosystems undermines public trust and creates negative externalities that outweigh short-term energy development benefits. Therefore, this project should be halted until rigorous environmental impact assessments are completed and all legal safeguards are respected.",
     "publishedAt": "Mon, 07 Dec 2026 12:18:34 +0200",
     "category": "Environment",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261006",
-    "sourceUrl": "https://yle.fi/a/74-20261006?origin=rss",
-    "title": "EU Relaxes Merger Rules – Aiming to Create Global Giants",
-    "originalSummary": "",
-    "analysis": "The European Union has approved a major overhaul of its merger regulations, relaxing rules on corporate acquisitions to help European companies achieve the scale needed to compete globally with American and Chinese rivals. This policy shift addresses long-standing concerns that overly stringent EU antitrust enforcement has hindered domestic firms from growing into competitive market leaders. While fostering global champions can enhance innovation and economic resilience, caution is required to prevent a reduction in intra-European competition that might harm consumers. Ultimately, this reform should be supported as a necessary adaptation to global economic realities, provided that regulatory oversight remains vigilant against anti-competitive monopolies.",
-    "publishedAt": "Mon, 07 Dec 2026 11:53:33 +0200",
-    "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
   }
