@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264320",
+    "sourceUrl": "https://yle.fi/a/74-20264320?origin=rss",
+    "title": "Päivi Räsänen Elected as Chair of the Christian Democrats Parliamentary Group",
+    "originalSummary": "Päivi Räsänen aloittaa tehtävässä 1. tammikuuta.",
+    "analysis": "MP Päivi Räsänen has been chosen to lead the Christian Democrats' parliamentary group starting January, succeeding Peter Östman. Räsänen emphasizes that the party's core focus will remain on defending security, human dignity, and compassion in decision-making. Leadership changes within coalition or opposition parties are vital for shaping legislative priorities and maintaining distinct ideological profiles in parliament. While internal party rotations are standard administrative procedures, strong leadership focused on core values can effectively steer coalition negotiations and policy debates, making it essential for parties to align their parliamentary direction with their overarching political mandates.",
+    "publishedAt": "Tue, 29 Dec 2026 11:53:41 +0200",
+    "category": "Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-lite-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20224811",
     "sourceUrl": "https://yle.fi/a/74-20224811?origin=rss",
     "title": "Pensioners Have Barely Paid for Their Own Pensions – We Reviewed the Persistent Misconceptions in the Heated Pension Debate",
@@ -537,16 +548,5 @@
     "category": "Foreign Policy",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261117",
-    "sourceUrl": "https://yle.fi/a/74-20261117?origin=rss",
-    "title": "Analysis: Zelenskyy arrives in Finland at a time when Finnish support for Ukraine is not as unconditional as before",
-    "originalSummary": "Kun sota on tullut lähemmäs, Ukrainan toiminnalle on alettu panna rajoja, kirjoittaa Ylen Nato-erikoistoimittaja Maria Stenroos.",
-    "analysis": "According to Yle's analysis and recent statements by President Alexander Stubb and Foreign Minister Elina Valtonen, Finland has shifted its foreign policy by advising Ukraine against striking Russian vessels in international waters and placing greater emphasis on domestic defense and economic considerations in its aid posture. While Finland continues to lead a 16-nation coalition supporting Ukrainian civil defense shelters, Kiel Institute figures cited by Yle indicate that Finland's military and financial contributions trail behind neighboring Nordic countries, as Helsinki retains modern defense equipment and favors aid mechanisms that benefit domestic industry.\n\nFrom a policy standpoint, this recalibration reflects the tension between maintaining solidarity with Ukraine and protecting national vulnerabilities, given that 95 percent of Finland's foreign trade moves by sea through Baltic ports. Emphasizing maritime security and fiscal sustainability helps mitigate immediate economic and escalation risks near Finnish waters, whereas restricting Ukrainian operations at sea narrows Kyiv's capacity to target Russian military logistics and oil revenues. Navigating these competing priorities requires weighing short-term national security and budgetary constraints against the long-term strategic objective of weakening Russia's war effort.",
-    "publishedAt": "Tue, 08 Dec 2026 01:38:46 +0200",
-    "category": "Foreign and Security Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
   }
 ]
