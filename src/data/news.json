@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264336",
+    "sourceUrl": "https://yle.fi/a/74-20264336?origin=rss",
+    "title": "Etla: Fast Construction Time Is More Important for Data Centers Than Cheap Electricity",
+    "originalSummary": "Tekoäly-yhtiöille ja datakeskusoperaattoreille aika on rahaa. Sujuva kaavoitus ja mahdollisuus liittyä nopeastikin verkkoon houkuttelevat keskuksia Suomeen.",
+    "analysis": "Researchers from the Research Institute of the Finnish Economy propose overhauling Finland's data center policy by auctioning electricity grid connections rather than using a queue system, and requiring operators to invest in local energy infrastructure. Moving away from a first-come, first-served model is economically rational, as it allows the state to capture economic rents from fast-tracked access while ensuring high-value projects are prioritized over speculative ones. Finland should adopt this market-based allocation mechanism, provided the auction design includes clear regulatory safeguards to prevent excessive market concentration and maintain overall grid reliability.",
+    "publishedAt": "Wed, 30 Dec 2026 00:01:35 +0200",
+    "category": "Energy Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264408",
+    "sourceUrl": "https://yle.fi/a/74-20264408?origin=rss",
+    "title": "SVT: President Stubb admits mistake in first Putin call – allies left without advance notice",
+    "originalSummary": "Tanskan pääministeri Mette Frederiksen syytti Suomea ja Norjaa sooloilusta.",
+    "analysis": "According to Yle, citing Swedish broadcaster SVT, Finnish President Alexander Stubb stated that he should have informed allies earlier about his October phone call with Russian President Vladimir Putin, while maintaining that dialogue remains necessary because avoiding communication has not ended the war in Ukraine. Stubb also questioned whether current U.S. foreign and security policy regarding Russia and Ukraine serves European interests. In contrast, Danish Prime Minister Mette Frederiksen and Swedish Prime Minister Ulf Kristersson, the latter cited via Dagens Nyheter, criticized the lack of prior coordination, expressed skepticism about the outcome of the call, and emphasized the importance of European unity.\n\nFrom a foreign policy perspective, the situation illustrates the tension between exploratory bilateral diplomacy and maintaining collective cohesion among allies. While advocates of direct contact argue that diplomatic channels can complement pressure when existing approaches have not stopped the conflict, critics contend that uncoordinated outreach risks weakening a unified European position. Ahead of Stubb's second conversation with Putin, Finland informed its allies more broadly, demonstrating how advance consultation can help reconcile strategic dialogue with alliance coordination.",
+    "publishedAt": "Tue, 29 Dec 2026 20:36:57 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264320",
     "sourceUrl": "https://yle.fi/a/74-20264320?origin=rss",
     "title": "Päivi Räsänen Elected as Chair of the Christian Democrats Parliamentary Group",
@@ -526,27 +548,5 @@
     "category": "Foreign and Security Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261349",
-    "sourceUrl": "https://yle.fi/a/74-20261349?origin=rss",
-    "title": "Analysis: Zelenskyy and Orpo disagree, even though they say they agree",
-    "originalSummary": "Presidentti Zelenskyin ja pääministeri Orpon lausunnoissa Ukrainan laivaiskuista on ilmeinen ristiriita, kirjoittaa politiikan toimittaja Petri Raivio.",
-    "analysis": "According to a Yle analysis, Finnish Prime Minister Petteri Orpo and President Alexander Stubb stated that Ukraine should refrain from conducting strikes in the Baltic Sea, even in international waters, while simultaneously announcing 10 million euros in Finnish funding for Ukrainian bomb shelters. In contrast, Ukrainian President Volodymyr Zelenskyy maintained that strikes against Russian military targets at sea constitute legitimate self-defense, a position echoed by Estonian Prime Minister Kristen Michal, who argued that targeting vessels carrying weapons and ammunition is justified.\n\nThis divergence highlights a complex policy tension between regional maritime stability and wartime defense priorities. From the Finnish leadership's perspective as described by Yle, discouraging military escalation in the Gulf of Finland protects vital European shipping routes, reduces the risk of oil spills, and prevents the conflict from spilling across Finland's borders. Meanwhile, the Ukrainian and Estonian viewpoints underscore the strategic importance of disrupting Russian military supply lines, demonstrating how differing geographic risks and security assessments shape allied interpretations of international law and defensive action.",
-    "publishedAt": "Tue, 08 Dec 2026 19:03:23 +0200",
-    "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261258",
-    "sourceUrl": "https://yle.fi/a/74-20261258?origin=rss",
-    "title": "Finland sends defense material aid and support for civilian protection to Ukraine",
-    "originalSummary": "Ukrainan presidentti Volodymyr Zelenskyi on tänään tiistaina Suomessa.",
-    "analysis": "Finland has decided to deliver its 36th defense equipment package to Ukraine, valued at approximately 341 million euros, alongside an additional 10 million euros for civilian protection and rescue operations. This substantial commitment underscores Finland's steadfast dedication to European security and regional deterrence against Russian aggression. Sustained military and humanitarian aid is crucial for maintaining Ukraine's defense capabilities and resilience, directly protecting democratic stability in Europe. This policy of robust support should be fully endorsed and continued, as reinforcing Ukraine's defense remains the most effective strategy for deterring broader geopolitical instability and upholding international law.",
-    "publishedAt": "Tue, 08 Dec 2026 13:18:52 +0200",
-    "category": "Foreign Policy",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
