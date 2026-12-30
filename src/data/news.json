@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20259878",
+    "sourceUrl": "https://yle.fi/a/74-20259878?origin=rss",
+    "title": "All of This Changes at the Turn of the Year and Affects Your Finances",
+    "originalSummary": "Työssäkäyvät saavat veronalennukset, mutta tukia saavien elintaso heikkenee. Alkoholi ja tupakka kallistuvat, omaishoitajien korvaukset kasvavat.",
+    "analysis": "According to Yle and calculations from the Taxpayers' Association of Finland (Veronmaksajain keskusliitto), Finland's upcoming fiscal and legislative changes combine targeted tax reductions—such as lower income taxes, reduced fuel carbon taxes, and higher caregiver allowances—with budget consolidation measures including continued index freezes on social benefits, increased healthcare client fees, higher alcohol and tobacco taxes, and the abolition of voluntary pension tax deductions. Economically, reducing taxes on wages and commuting can strengthen work incentives and leave more disposable income for employed households, while higher excise taxes on alcohol and tobacco align with public health objectives. At the same time, freezing social benefit indices through 2027 and raising healthcare maximum fees reduce real purchasing power and raise costs for lower-income and frequent-care residents. Evaluating this policy mix centers on balancing fiscal discipline and work incentives against social equity, highlighting the trade-off between broad tax relief and maintaining adequate safety nets.",
+    "publishedAt": "Wed, 30 Dec 2026 06:00:38 +0200",
+    "category": "Economics and Social Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264336",
     "sourceUrl": "https://yle.fi/a/74-20264336?origin=rss",
     "title": "Etla: Fast Construction Time Is More Important for Data Centers Than Cheap Electricity",
@@ -534,17 +545,6 @@
     "originalSummary": "Zelenskyin vierailu lähettää viestejä niin Venäjälle kuin kotimaahankin, arvioivat asiantuntijat.",
     "analysis": "Yle reports that Finnish Prime Minister Petteri Orpo announced a new 10 million euro contribution for mobile civil defense shelters in Ukraine during a Vantaa coalition summit attended by President Volodymyr Zelenskyy, bringing total coalition funding to over 100 million euros. Simultaneously, Yle notes debate surrounding Finnish President Alexander Stubb's statement urging Ukraine to halt strikes on Russian vessels in the Baltic Sea, even in international waters.\n\nAccording to Nordic West Office CEO Charly Salonius-Pasternak and Finnish Institute of International Affairs researcher Tyyne Karjalainen, Stubb's remarks risk questioning Ukraine's legal right to self-defense and prompting similar restrictions elsewhere in Europe, though Zelenskyy's visit signaled that bilateral relations remain intact. From a policy perspective, funding civil defense infrastructure addresses an urgent humanitarian need in a way that broadens coalition participation, while managing Baltic Sea escalation risks requires balancing regional security interests against maintaining consistent allied support for Ukraine's defensive capabilities.",
     "publishedAt": "Wed, 09 Dec 2026 06:30:35 +0200",
-    "category": "Foreign and Security Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261343",
-    "sourceUrl": "https://yle.fi/a/74-20261343?origin=rss",
-    "title": "What Zelenskyy's visit to Finland was like: 10 million euros in support for Ukraine's civil defense shelters",
-    "originalSummary": "Ukrainan presidenttiparin Suomen-vierailu oli ohjelmantäyteinen.",
-    "analysis": "According to Yle, Finnish Prime Minister Petteri Orpo announced that Finland will provide 10 million euros to develop civil defense shelters in Ukraine, alongside an upcoming government decision on a 340-million-euro military aid package. Orpo highlighted the need to protect civilians in settings such as hospitals and kindergartens, while Ukrainian President Volodymyr Zelenskyy told the Finnish Parliament that the outcome of the war directly impacts European security and Russia's neighbors. Directing funds toward permanent and mobile shelters targets immediate civilian safety needs and leverages Finnish expertise in civil defense, while military aid supports Ukraine's defense capacity. At the same time, sustained foreign assistance entails ongoing budgetary commitments and requires careful oversight to ensure resources are delivered effectively alongside domestic fiscal priorities.",
-    "publishedAt": "Tue, 08 Dec 2026 19:34:41 +0200",
     "category": "Foreign and Security Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
