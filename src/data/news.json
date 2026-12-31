@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264710",
+    "sourceUrl": "https://yle.fi/a/74-20264710?origin=rss",
+    "title": "Polish President Invites Stubb for an Official Visit",
+    "originalSummary": "Presidentit kehuivat Puolan ja Suomen suhdetta läheiseksi ja hyväksi.",
+    "analysis": "Finnish President Alexander Stubb confirmed close coordination with Poland to strengthen air and missile defense along NATO's eastern flank following recent airspace violations. Deepening defense cooperation among frontline allied nations is strategically necessary and cost-effective, directly improving integrated surveillance and collective deterrence against persistent hybrid incursions. This cooperative policy should be actively supported and broadened through standardized operational protocols and real-time intelligence sharing to ensure credible border integrity.",
+    "publishedAt": "Thu, 31 Dec 2026 18:30:41 +0200",
+    "category": "Foreign & Defense Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
     "id": "https://yle.fi/a/74-20264566",
     "sourceUrl": "https://yle.fi/a/74-20264566?origin=rss",
     "title": "Marttinen: Municipalities' Right to Ban Fireworks Under Review at Ministry",
@@ -537,16 +548,5 @@
     "category": "Economics",
     "isFromSummary": false,
     "model": "gemini-flash-lite-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261380",
-    "sourceUrl": "https://yle.fi/a/74-20261380?origin=rss",
-    "title": "Economic growth requires raising the level of education and productive allocation of labor, says the Bank of Finland",
-    "originalSummary": "Suomen työmarkkinat sopeutuvat heikosti taloudellisiin muutoksiin, todetaan Suomen Pankin raportissa.",
-    "analysis": "According to a Bank of Finland report and Governor Olli Rehn, Finland's long-term economic growth requires raising higher education attainment—currently below 40 percent among 25–34-year-olds compared to over 50 percent in other Nordic countries—and allocating labor more productively. The central bank recommends increasing university starting places in natural sciences and technology, strengthening adult education and continuous learning, and curbing youth unemployment to mitigate structural unemployment. Redirecting education capacity toward innovation-driven fields rather than current short-term labor needs aims to stimulate technological productivity and shape future industries, though it also entails fiscal costs and forecasting risks if future market demands evolve unexpectedly. Combining targeted expansion in technology and science education with continuous adult retraining addresses both long-term human capital deficits and labor market adaptability.",
-    "publishedAt": "Wed, 09 Dec 2026 07:00:48 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
   }
 ]
