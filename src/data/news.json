@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264702",
+    "sourceUrl": "https://yle.fi/a/74-20264702?origin=rss",
+    "title": "Analysis: Stubb's Optimism for Peace Fades, but Finland's Support for Ukraine Remains 'Unwavering'",
+    "originalSummary": "Puheessaan vuodelle 2027 Stubb puhuu suoraan Venäjän uhkasta mutta myös korostaa Suomen vahvuutta, kirjoittaa Nato-erikoistoimittaja Maria Stenroos.",
+    "analysis": "According to Yle's analysis of President Alexander Stubb’s New Year’s address, Finland affirmed that Russia represents its primary long-term security threat while pledging steadfast support for Ukraine and maintaining a high-readiness national defense. Balancing firm deterrence with measured diplomacy, exemplified by intercepting a Russian missile without escalating tensions, is necessary and effective for securing Finland's critical border and stabilizing NATO's eastern flank. This strategic doctrine should be maintained, provided that unilateral diplomatic engagements are tightly coordinated with European allies to preserve unified collective security.",
+    "publishedAt": "Fri, 01 Jan 2027 12:54:38 +0200",
+    "category": "Foreign & Defense Policy",
+    "isFromSummary": false,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "id": "https://yle.fi/a/74-20264685",
+    "sourceUrl": "https://yle.fi/a/74-20264685?origin=rss",
+    "title": "President Stubb: Russia is Finland's biggest security threat, but Finns must not submit to fear",
+    "originalSummary": "Tasavallan presidentti Alexander Stubb kuvasi uudenvuodenpuheessaan Suomen turvallisuusympäristöä myrskyisäksi – nuorille hän haluaa luoda toivoa.",
+    "analysis": "According to Yle, Finnish President Alexander Stubb stated in his New Year's speech that Russia remains Finland's primary security threat, emphasizing continued support for Ukraine, credible military deterrence, and national preparedness through NATO, EU, and Nordic cooperation. Alongside traditional defense, Stubb called for building resilience to artificial intelligence across national cybersecurity, economic competitiveness in advanced technologies, and social policies aimed at distributing technological benefits fairly. From a policy standpoint, integrating conventional defense deterrence with technological readiness and social cohesion seeks to address interconnected geopolitical and economic risks. However, sustaining long-term defense capabilities and advanced technology investments while safeguarding equitable social outcomes and democratic institutions requires careful resource allocation and continuous adaptation to evolving international and technological pressures.",
+    "publishedAt": "Fri, 01 Jan 2027 11:30:35 +0200",
+    "category": "Foreign and Security Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264710",
     "sourceUrl": "https://yle.fi/a/74-20264710?origin=rss",
     "title": "Polish President Invites Stubb for an Official Visit",
@@ -526,27 +548,5 @@
     "category": "Foreign Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261951",
-    "sourceUrl": "https://yle.fi/a/74-20261951?origin=rss",
-    "title": "EU delegation visited the eastern border in Lapland and gained insight into Finland's pressure as Russia's neighbor",
-    "originalSummary": "Mepit vierailivat Ivalossa samaan aikaan kun käydään EU:n budjettineuvotteluita. Niissä Suomelle on väläytelty miljardin euron lisärahaa rajaturvallisuuteen.",
-    "analysis": "According to Yle, Finnish MEP Mika Aaltola stated after leading an EU parliamentary delegation to Lapland that Finland anticipates a larger recipient role in the upcoming EU budget, advocating for funding toward both physical border security and northern civil structures such as healthcare and police response times. From an economic and strategic standpoint, pairing hard security with civil resilience addresses the practical vulnerabilities of sparsely populated border regions, though EU states without a Russian border compete for the same finite resources. Evaluating the proposal objectively, directing EU funds toward dual-purpose regional resilience can strengthen external border management, provided that strict allocation criteria separate geopolitical security needs from standard national public spending.",
-    "publishedAt": "Sat, 12 Dec 2026 09:25:14 +0200",
-    "category": "EU Policy and Security",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261668",
-    "sourceUrl": "https://yle.fi/a/74-20261668?origin=rss",
-    "title": "Orpo Comments on Chancellor of Justice Rulings: Justice Prevailed",
-    "originalSummary": "Oikeuskansleri katsoo, että pääministeri Petteri Orpo (kok.) ei ollut esteellinen Helsingin Garden-hankkeen tukea ja Valmet Automotiven pelastamista koskevissa päätöksissä.",
-    "analysis": "Prime Minister Petteri Orpo was cleared by the Chancellor of Justice regarding potential conflicts of interest in the conditional funding for Helsinki's Garden arena and the rescue of Valmet Automotive. The rulings confirm that campaign financing from connected parties did not create disqualifying biases. Upholding strict ethical standards while allowing pragmatic state intervention for major employment crises is essential for maintaining public trust. To balance economic necessity with transparency, the government should establish clearer, standardized guidelines for regional and industrial support measures to preemptively eliminate accusations of undue influence.",
-    "publishedAt": "Thu, 10 Dec 2026 11:40:26 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-flash-lite-latest"
   }
 ]
