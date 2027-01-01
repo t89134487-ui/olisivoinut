@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264502",
+    "sourceUrl": "https://yle.fi/a/74-20264502?origin=rss",
+    "title": "Antti Häkkänen on the shot-down missile: \"Now we are trying to find out where the missile was heading\"",
+    "originalSummary": "Puolustusministeri vastasi median kysymyksiin uudenvuodenpäivän vastaanoton kynnyksellä.",
+    "analysis": "According to Yle, Finnish Defence Minister Antti Häkkänen stated that Finland is conducting an independent investigation into a missile that entered Finnish territory, while warning that Russia is accelerating hybrid activity and rebuilding its military forces. Häkkänen emphasized that Finland must continue strengthening its defense while also viewing President Alexander Stubb's phone call with Vladimir Putin as a constructive way to deliver a clear message. From a security policy perspective, pairing an independent technical inquiry with continued defense investments supports informed decision-making and credible deterrence, while calibrated diplomatic communication helps manage escalation risks. Balancing resource allocation for defense readiness with transparent fact-finding remains a central consideration in navigating heightened regional tensions.",
+    "publishedAt": "Fri, 01 Jan 2027 17:55:51 +0200",
+    "category": "Defense and Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264702",
     "sourceUrl": "https://yle.fi/a/74-20264702?origin=rss",
     "title": "Analysis: Stubb's Optimism for Peace Fades, but Finland's Support for Ukraine Remains 'Unwavering'",
@@ -535,17 +546,6 @@
     "analysis": "According to Yle, Finland's Parliament passed a Basic Education Act reform establishing uniform national minimum competence criteria, which Prime Minister Petteri Orpo states will prevent students from advancing on undeserved passing grades. Preliminary survey results from the University of Eastern Finland show that over a third of surveyed teachers have granted passing grades despite insufficient skills, often under pressure from school leadership, support staff, or parents.\n\nWhile researcher Leea Lakka notes that clearer national criteria could give teachers stronger backing to enforce standards, she and several teachers interviewed by Yle caution that requiring students to repeat a grade over a single failed subject may increase the temptation to issue mercy passes. Teachers Niklas Koppatz and Ilona Ruiz also raise economic and pedagogical concerns, pointing out that funding an extra school year at roughly 12,000 euros per student reduces resources that could hire support teachers, and that repeating a grade can damage motivation. Ultimately, the policy's effectiveness depends on balancing firmer assessment standards with adequate classroom support for struggling learners.",
     "publishedAt": "Sun, 13 Dec 2026 05:30:35 +0200",
     "category": "Education Policy",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20262049",
-    "sourceUrl": "https://yle.fi/a/74-20262049?origin=rss",
-    "title": "Valtonen: Russia will not be admitted to the Ice Hockey World Championships",
-    "originalSummary": "EU-maat pääsivät perjantaina sopuun uusista pakotteista. Valtonen vahvisti niiden tarkoittavan, että Venäjä ei pääse jääkiekon MM-kisoihin.",
-    "analysis": "According to Yle, Finnish Foreign Minister Elina Valtonen stated that new EU sanctions prohibiting Russian athletes from competing under the Russian flag will prevent Russia from participating in the upcoming Ice Hockey World Championships in Germany. Valtonen described the measure, announced by European Commission President Ursula von der Leyen, as a necessary countermeasure against Russia's actions and hybrid operations, while also noting that EU member states have not reached agreement on a complete ban on Russian tourist visas and welcoming potential short ceasefires in Ukraine. From a policy perspective, supporters argue that banning national representation in major sporting events reinforces diplomatic isolation and aligns EU-wide rules with Finland's stricter stance. At the same time, policy assessments often highlight that symbolic restrictions and partial visa limits have constrained direct leverage over military decisions and depend heavily on consistent enforcement across all member states to remain credible and effective.",
-    "publishedAt": "Sat, 12 Dec 2026 09:37:46 +0200",
-    "category": "Foreign Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
   }
