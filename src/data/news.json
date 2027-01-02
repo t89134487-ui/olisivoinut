@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264809",
+    "sourceUrl": "https://yle.fi/a/74-20264809?origin=rss",
+    "title": "Office of the President keeps transcript of Stubb and Putin's call secret",
+    "originalSummary": "",
+    "analysis": "According to Yle, the Office of the President of Finland declined to release the written transcript of Monday's phone call between President Alexander Stubb and Russian President Vladimir Putin to the Finnish News Agency STT, citing confidentiality provisions under the Act on the Openness of Government Activities. As Yle reports, Stubb stated at a press conference that Putin apologized to Finland for a Russian missile landing in Pyhäjärvi on December 23, whereas Putin described the incident to Russian media as regrettable and unintentional.\n\nFrom a policy standpoint, the decision reflects a recurring balance in Finnish governance between diplomatic confidentiality and public transparency. On one hand, applying secrecy laws to high-level foreign policy records is intended to safeguard sensitive diplomatic channels and national security interests. On the other hand, withholding the transcript leaves the public dependent on potentially divergent summaries from the respective leaders, raising questions regarding public accountability and the verification of official state communications.",
+    "publishedAt": "Sat, 02 Jan 2027 06:39:42 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264502",
     "sourceUrl": "https://yle.fi/a/74-20264502?origin=rss",
     "title": "Antti Häkkänen on the shot-down missile: \"Now we are trying to find out where the missile was heading\"",
@@ -535,17 +546,6 @@
     "analysis": "According to Yle and an international comparison by the Taxpayers' Association of Finland (Veronmaksajain Keskusliitto), Finland taxes a middle-income earner making 54,000 euros annually at a rate 3.5 percentage points above the 17-country peer average and 7.2 percentage points higher than Sweden, with a marginal tax rate of roughly 48 percent starting at 37,000 euros. The association's chief economist, Mikael Kirkko-Jaakkola, argues that these rates weaken incentives to pursue more demanding, higher-paid roles and create a tax advantage for automation and artificial intelligence over human labor. In policy terms, lowering marginal tax rates on middle incomes is seen by proponents as a way to encourage labor supply, reward career progression, and align Finland's tax competitiveness with Nordic peers. Conversely, Finland's labor taxation underpins comprehensive public services and social security, meaning any reassessment of income tax levels must weigh potential improvements in work incentives against fiscal sustainability and the financing of the welfare state.",
     "publishedAt": "Tue, 15 Dec 2026 01:00:35 +0200",
     "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
-  },
-  {
-    "id": "https://yle.fi/a/74-20261298",
-    "sourceUrl": "https://yle.fi/a/74-20261298?origin=rss",
-    "title": "Teacher says they were reprimanded for wanting to give a student a failing grade – this is how teachers are pressured into giving mercy passes",
-    "originalSummary": "Monet peruskoulun opettajat kokevat painetta antaa heikosti pärjääville oppilaille arvosanan viisi, vaikka oppilaan taidot eivät siihen riittäisi.",
-    "analysis": "According to Yle, Finland's Parliament passed a Basic Education Act reform establishing uniform national minimum competence criteria, which Prime Minister Petteri Orpo states will prevent students from advancing on undeserved passing grades. Preliminary survey results from the University of Eastern Finland show that over a third of surveyed teachers have granted passing grades despite insufficient skills, often under pressure from school leadership, support staff, or parents.\n\nWhile researcher Leea Lakka notes that clearer national criteria could give teachers stronger backing to enforce standards, she and several teachers interviewed by Yle caution that requiring students to repeat a grade over a single failed subject may increase the temptation to issue mercy passes. Teachers Niklas Koppatz and Ilona Ruiz also raise economic and pedagogical concerns, pointing out that funding an extra school year at roughly 12,000 euros per student reduces resources that could hire support teachers, and that repeating a grade can damage motivation. Ultimately, the policy's effectiveness depends on balancing firmer assessment standards with adequate classroom support for struggling learners.",
-    "publishedAt": "Sun, 13 Dec 2026 05:30:35 +0200",
-    "category": "Education Policy",
     "isFromSummary": false,
     "model": "gemini-4-hydrogen"
   }
