@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://yle.fi/a/74-20264828",
+    "sourceUrl": "https://yle.fi/a/74-20264828?origin=rss",
+    "title": "Foreign Affairs Committee Chair Koskinen on strikes in Iran: Finland must present a united front with the EU",
+    "originalSummary": "Ulkoministeri Elina Valtonen kertoo viestipalvelu X:ssä pitävänsä sotatoimien jatkumista Lähi-idässä erittäin huolestuttavana.",
+    "analysis": "According to Yle, Finnish Foreign Affairs Committee Chair Johannes Koskinen (SDP) urges Finland to act in unity with the European Union following US and Israeli strikes on Iran, while Foreign Minister Elina Valtonen (NCP) condemns Iran's retaliatory attacks on regional neighbors and warns of broader threats to international security. Koskinen emphasizes adherence to international law, the UN Charter, and diplomatic mediation over military escalation, noting that ongoing hostilities risk civilian casualties and global oil and gas price spikes. He also suggests pairing existing economic sanctions with potential diplomatic incentives through EU and UN channels. Relying on coordinated EU leverage offers Finland greater collective diplomatic weight to promote de-escalation and protect economic stability, though achieving negotiated outcomes remains difficult while active military strikes continue and internal political reactions in Iran remain uncertain.",
+    "publishedAt": "Sat, 02 Jan 2027 13:12:25 +0200",
+    "category": "Foreign Policy",
+    "isFromSummary": false,
+    "model": "gemini-4-hydrogen"
+  },
+  {
     "id": "https://yle.fi/a/74-20264809",
     "sourceUrl": "https://yle.fi/a/74-20264809?origin=rss",
     "title": "Office of the President keeps transcript of Stubb and Putin's call secret",
@@ -537,16 +548,5 @@
     "category": "Justice",
     "isFromSummary": false,
     "model": "gemini-flash-latest"
-  },
-  {
-    "id": "https://yle.fi/a/74-20262376",
-    "sourceUrl": "https://yle.fi/a/74-20262376?origin=rss",
-    "title": "Taxpayers' Association Wage Tax Comparison: Finnish Taxation Does Not Incentivize Middle-Income Earners to Strive for Higher-Paid Work",
-    "originalSummary": "Samasta vuositulosta jää Suomessa liki 3 900 euroa vähemmän käteen kuin Ruotsissa, kertoo Veronmaksajain Keskusliitto.",
-    "analysis": "According to Yle and an international comparison by the Taxpayers' Association of Finland (Veronmaksajain Keskusliitto), Finland taxes a middle-income earner making 54,000 euros annually at a rate 3.5 percentage points above the 17-country peer average and 7.2 percentage points higher than Sweden, with a marginal tax rate of roughly 48 percent starting at 37,000 euros. The association's chief economist, Mikael Kirkko-Jaakkola, argues that these rates weaken incentives to pursue more demanding, higher-paid roles and create a tax advantage for automation and artificial intelligence over human labor. In policy terms, lowering marginal tax rates on middle incomes is seen by proponents as a way to encourage labor supply, reward career progression, and align Finland's tax competitiveness with Nordic peers. Conversely, Finland's labor taxation underpins comprehensive public services and social security, meaning any reassessment of income tax levels must weigh potential improvements in work incentives against fiscal sustainability and the financing of the welfare state.",
-    "publishedAt": "Tue, 15 Dec 2026 01:00:35 +0200",
-    "category": "Economics",
-    "isFromSummary": false,
-    "model": "gemini-4-hydrogen"
   }
 ]
